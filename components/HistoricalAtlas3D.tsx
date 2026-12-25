@@ -66,6 +66,7 @@ export default function HistoricalAtlas3D(){
  return()=>{active=false;cancelAnimationFrame(frame);observer.disconnect();renderer.domElement.removeEventListener("pointerdown",click);controls.dispose();scene.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();const mats=Array.isArray(o.material)?o.material:[o.material];mats.forEach(m=>m.dispose());}});renderer.dispose();renderer.domElement.remove();objects.current.clear();};
  },[]);
  useEffect(()=>{objects.current.forEach((m,id)=>{(m.material as THREE.MeshBasicMaterial).color.set(id===selected?"#fff0a6":"#73e7ff");m.scale.setScalar(id===selected?1.8:1);});},[selected]);
+ useEffect(()=>{const allowed=new Set(visible.map(p=>p.id));objects.current.forEach((m,id)=>{m.visible=allowed.has(id);});},[visible]);
  const label=(en:string,arText:string)=>ar?arText:en;
  return <main className="historical-atlas" dir={ar?"rtl":"ltr"}>
  <header className="atlas-nav"><Link href="/" className="atlas-brand"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></Link><div><button onClick={()=>setAr(!ar)}><Languages size={15}/>{ar?"English":"العربية"}</button><Link href="/"><ArrowLeft size={15}/>{label("Archive","الأرشيف")}</Link></div></header>
