@@ -10,6 +10,8 @@ export type HistoricalRecord = {
   sources: { label: string; url: string }[];
 };
 
+const curatedRecordIds = new Set(["giza","petra","babylon","jericho","rome","athens","baghdad","timbuktu","angkor","machu","ur","thebes","persepolis","palmyra","byzantium","cordoba","aksum","tenochtitlan","greatZimbabwe","kyoto","stonehenge","teotihuacan","indus","versailles","industrial"]);
+
 export const historicalRecords: HistoricalRecord[] = [
 {
  id:"giza",name:"Giza Plateau",ar:"هضبة الجيزة",region:"Africa · Egypt",period:"Old Kingdom to present",coordinates:"29.9792° N, 31.1342° E",
@@ -769,7 +771,7 @@ historicalRecords.push(
  ],
  sources:[{label:"Science and Industry Museum, Manchester",url:"https://www.scienceandindustrymuseum.org.uk/"},{label:"UNESCO · Derwent Valley Mills",url:"https://whc.unesco.org/en/list/1030/"},{label:"The National Archives · Industrial Revolution",url:"https://www.nationalarchives.gov.uk/education/resources/industrial-revolution/"}]
 },
-...globalSites.map((site): HistoricalRecord => ({
+...globalSites.filter(site => !curatedRecordIds.has(site.id)).map((site): HistoricalRecord => ({
  id:site.id,name:site.name,ar:site.ar,region:site.region+" · "+site.country,period:site.date,coordinates:site.lat.toFixed(4)+"°, "+site.lon.toFixed(4)+"°",
  overview:site.detail+" The archaeological record is interpreted through its architecture, material culture, inscriptions, landscape and relationship with wider regional networks. Dates and interpretations may be revised as research advances.",
  arOverview:site.arDetail+" وتُقرأ أهمية الموقع من خلال عمارته ولقىه ونقوشه ومشهده الطبيعي وصلته بالشبكات الإقليمية. وقد تتغير التواريخ والتفسيرات مع تقدم البحث الأثري.",
