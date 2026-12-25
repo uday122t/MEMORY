@@ -203,18 +203,24 @@ export default function HistoricalAtlas3D(){
   objects.current.clear();
   places.forEach(place=>{
    const pin=new THREE.Mesh(
-    new THREE.SphereGeometry(.19,16,16),
-    new THREE.MeshBasicMaterial({color:place.id===selected?"#fff0a6":"#73e7ff"})
+    new THREE.SphereGeometry(.12,18,18),
+    new THREE.MeshBasicMaterial({color:place.id===selected?"#fff0a6":"#73e7ff",emissive:"#167ca0",emissiveIntensity:1.15})
    );
-   pin.position.copy(xyz(place.lat,place.lon));
+   pin.position.copy(xyz(place.lat,place.lon,5.12));
    pin.userData.id=place.id;
    pinGroup.add(pin);
    objects.current.set(place.id,pin);
-   const stem=new THREE.Mesh(
-    new THREE.CylinderGeometry(.012,.012,.28,5),
-    new THREE.MeshBasicMaterial({color:"#70dfff",transparent:true,opacity:.55})
+   const halo=new THREE.Mesh(
+    new THREE.SphereGeometry(.22,16,16),
+    new THREE.MeshBasicMaterial({color:"#55dfff",transparent:true,opacity:.24,depthWrite:false})
    );
-   stem.position.copy(xyz(place.lat,place.lon,5.13));
+   halo.position.copy(pin.position);
+   pinGroup.add(halo);
+   const stem=new THREE.Mesh(
+    new THREE.CylinderGeometry(.018,.018,.25,7),
+    new THREE.MeshBasicMaterial({color:"#70dfff",transparent:true,opacity:.9})
+   );
+   stem.position.copy(xyz(place.lat,place.lon,5.015));
    stem.lookAt(0,0,0);
    pinGroup.add(stem);
   });
@@ -238,7 +244,9 @@ export default function HistoricalAtlas3D(){
    raycaster.setFromCamera(pointer,camera);
    const pinHit=raycaster.intersectObjects([...objects.current.values()],false)[0];
    if(pinHit?.object.userData.id){
-    setSelected(String(pinHit.object.userData.id));
+    const placeId=String(pinHit.object.userData.id);
+    setSelected(placeId);
+    window.location.assign(`/atlas/${encodeURIComponent(placeId)}`);
     return;
    }
    if(!countryFeatures.length)return;
