@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { ArrowDown, ArrowRight, ArrowUpRight, Atom, BookOpen, Globe2, Menu, Orbit, Search, Sparkles, Telescope, Clock3, Dna, Landmark, ChevronDown } from "lucide-react";
+import OrbitExplorer from "@/components/OrbitExplorer";
 
 const copy = {
   en: {
