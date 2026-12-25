@@ -11,7 +11,8 @@ const routes = [
   "/privacy",
   "/terms",
   ...["cosmos", "earth", "life", "ancient", "science", "future"].map(slug => "/topics/" + slug),
-  ...historicalRecords.map(record => "/atlas/" + record.id)
+  ...historicalRecords.map(record => "/atlas/" + record.id),
+  "/atlas/constantinople1453"
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
