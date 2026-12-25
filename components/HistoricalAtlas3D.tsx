@@ -158,7 +158,7 @@ export default function HistoricalAtlas3D(){
   places.forEach(place=>{
    const pin=new THREE.Mesh(
     new THREE.SphereGeometry(.17,20,20),
-    new THREE.MeshBasicMaterial({color:place.id===selected?"#fff0a6":"#73e7ff",emissive:"#167ca0",emissiveIntensity:1.15})
+    new THREE.MeshStandardMaterial({color:place.id===selected?"#fff0a6":"#73e7ff",emissive:"#167ca0",emissiveIntensity:1.15,roughness:.35,metalness:.05})
    );
    pin.position.copy(xyz(place.lat,place.lon,5.18));
    pin.userData.id=place.id;
