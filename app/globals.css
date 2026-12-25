@@ -50,3 +50,6 @@
 .museum-page[dir="rtl"] .museum-note{direction:rtl}
 .museum-page[dir="rtl"] .museum-info{text-align:right}
 @media(max-width:500px){.mercury-body{left:calc(50% - 54px);top:calc(48% - 58px)}.venus-body{left:calc(50% + 47px);top:calc(48% - 82px)}.moon-body{left:calc(50% + 115px);top:calc(48% - 20px)}}
+
+.footer-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.footer-links a{font-size:9px;color:#829bb5}.footer-links a:hover{color:var(--cyan)}
+@media(max-width:800px){footer{gap:16px;flex-wrap:wrap}.footer-links{order:3;width:100%;gap:13px}}
