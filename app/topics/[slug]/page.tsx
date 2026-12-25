@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, BookOpen, Clock3, Globe2 } from "lucide-react";
+import TopicExperience from "./TopicExperience";
 
 const chapters = {
   cosmos: {
@@ -88,10 +88,5 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
   const { slug } = await params;
   const chapter = chapters[slug as keyof typeof chapters];
   if (!chapter) notFound();
-  return <main className="topic-page">
-    <header className="topic-page-nav"><Link href="/" className="topic-page-brand"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></Link><Link href="/#explore" className="back-link"><ArrowLeft size={15}/> Explore all chapters</Link></header>
-    <section className="topic-hero"><div className="topic-hero-orb"/><div className="topic-hero-content"><div className="section-label">{chapter.eyebrow}</div><h1>{chapter.title}</h1><p>{chapter.subtitle}</p><div className="topic-meta"><span><BookOpen size={14}/> RESEARCH GUIDE</span><span><Clock3 size={14}/> 8–12 MIN READ</span><span><Globe2 size={14}/> GLOBAL HISTORY</span></div></div></section>
-    <div className="topic-body"><article className="topic-article"><p className="topic-intro">{chapter.intro}</p>{chapter.sections.map(([title, body], i) => <section className="topic-article-section" key={title}><div className="section-label">0{i+1} / FIELD NOTES</div><h2>{title}</h2><p>{body}</p></section>)}<section className="source-list"><div className="section-label">FURTHER READING / PRIMARY SOURCES</div><h2>Explore the evidence.</h2><p>These trusted scientific and cultural institutions provide deeper material and ongoing research.</p>{chapter.sources.map(([label, url]) => <a href={url} target="_blank" rel="noreferrer" key={url}>{label}<ArrowUpRight size={16}/></a>)}</section></article><aside className="topic-facts"><div className="section-label">AT A GLANCE</div><h3>Key reference points</h3>{chapter.facts.map(([label,value])=><div className="fact-row" key={label}><span>{label}</span><strong>{value}</strong></div>)}<Link href="/#timeline" className="fact-link">Explore the timeline <ArrowUpRight size={15}/></Link></aside></div>
-    <footer className="topic-page-footer"><Link href="/" className="topic-page-brand"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></Link><span>© 2026 MEMORY · KNOWLEDGE WITH CONTEXT</span></footer>
-  </main>;
+  return <TopicExperience slug={slug} chapter={chapter}/>;
 }
