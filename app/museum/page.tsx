@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, ArrowUpRight, Orbit, Sparkles, Languages } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Orbit, Sparkles, Languages, Globe2 } from "lucide-react";
 
 const bodies = [
  {id:"sun",name:"The Sun",ar:"الشمس",kind:"G-type main-sequence star",arKind:"نجم من التسلسل الرئيسي",fact:"The Sun contains about 99.86% of the Solar System's total mass.",arFact:"تحتوي الشمس على نحو 99.86% من كتلة النظام الشمسي.",distance:"Centre of the Solar System",arDistance:"مركز النظام الشمسي",period:"~4.6 billion years old",arPeriod:"عمرها نحو 4.6 مليار سنة",className:"sun"},
@@ -19,7 +19,7 @@ export default function MuseumPage(){
  const label=(en:string,arabic:string)=>ar?arabic:en;
  return <main className="museum-page" dir={ar?"rtl":"ltr"}>
   <header className="topic-page-nav"><Link href="/" className="topic-page-brand"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></Link><div className="topic-nav-actions"><button className="topic-language" onClick={()=>setAr(!ar)}><Languages size={15}/>{ar?"English":"العربية"}</button><Link href="/" className="back-link"><ArrowLeft size={15}/>{label("Back to the archive","العودة إلى الأرشيف")}</Link></div></header>
-  <section className="museum-intro"><div className="section-label">{label("INTERACTIVE EXHIBITION / 001","معرض تفاعلي / 001")}</div><h1>{label("The Solar","النظام")}<br/><em>{label("System.","الشمسي.")}</em></h1><p>{label("A guided look at our stellar neighbourhood. Select a world, explore its place in the system, and discover the scale of our cosmic home.","جولة في جوارنا النجمي. اختر جرمًا سماويًا، واستكشف موقعه في النظام الشمسي، واكتشف اتساع موطننا الكوني.")}</p><div className="museum-kicker"><Orbit size={15}/> {label("AN INTERACTIVE MEMORY EXHIBIT","معرض تفاعلي من MEMORY")}</div><Link href="/museum/3d" className="museum3d-launch">{label("ENTER THE REAL 3D EXPERIENCE","ادخل التجربة ثلاثية الأبعاد")} <ArrowUpRight size={15}/></Link></section>
+  <section className="museum-intro"><div className="section-label">{label("INTERACTIVE EXHIBITION / 001","معرض تفاعلي / 001")}</div><h1>{label("The Solar","النظام")}<br/><em>{label("System.","الشمسي.")}</em></h1><p>{label("A guided look at our stellar neighbourhood. Select a world, explore its place in the system, and discover the scale of our cosmic home.","جولة في جوارنا النجمي. اختر جرمًا سماويًا، واستكشف موقعه في النظام الشمسي، واكتشف اتساع موطننا الكوني.")}</p><div className="museum-kicker"><Orbit size={15}/> {label("AN INTERACTIVE MEMORY EXHIBIT","معرض تفاعلي من MEMORY")}</div><Link href="/museum/3d" className="museum3d-launch">{label("EXPLORE THE 3D SOLAR SYSTEM","استكشف النظام الشمسي ثلاثي الأبعاد")} <ArrowUpRight size={15}/></Link><Link href="/atlas" className="museum3d-launch">{label("OPEN THE 3D HISTORICAL WORLD ATLAS","افتح أطلس العالم التاريخي ثلاثي الأبعاد")} <Globe2 size={15}/></Link></section>
   <section className="museum-stage">
    <div className="museum-scene" aria-label={label("Stylized interactive model of the Solar System","نموذج تفاعلي توضيحي للنظام الشمسي")}>
     <div className="space-grid"/><div className="solar-orbit orbit-mercury"/><div className="solar-orbit orbit-venus"/><div className="solar-orbit orbit-earth"/><div className="solar-orbit orbit-mars"/><div className="solar-orbit orbit-jupiter"/>
