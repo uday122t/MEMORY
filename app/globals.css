@@ -128,3 +128,17 @@
 .history-record-footer{display:flex;justify-content:space-between;gap:18px;padding:28px 9%;color:#7894a7;font:9px 'DM Mono';letter-spacing:.1em}.history-record-footer a{color:#86deef;text-decoration:none}
 @media(max-width:760px){.history-hero{padding:52px 6%;min-height:360px}.history-globe-mark{left:-100px;opacity:.2}.history-overview{grid-template-columns:1fr;gap:12px;padding:45px 6%}.history-section{padding:45px 6%}.history-civilization-grid,.history-event-grid,.history-heritage-grid{grid-template-columns:1fr 1fr}.history-section-nav{padding:12px 5%}.history-life-grid{grid-template-columns:1fr}.history-timeline-item{grid-template-columns:1fr;gap:7px}.history-sources ol{grid-template-columns:1fr}.history-record-footer{padding:23px 6%;flex-wrap:wrap}}
 @media(max-width:480px){.history-record-nav{height:60px;padding:0 5%}.history-back{font-size:9px}.history-wordmark{font-size:12px}.history-hero h1{font-size:43px}.history-hero-copy>p{font-size:13px}.history-civilization-grid,.history-event-grid,.history-heritage-grid{grid-template-columns:1fr}.history-info-card,.history-event-card,.history-heritage-card,.history-life-grid article{padding:17px}.history-timeline{margin-inline-start:8px}.history-timeline-item{padding-bottom:22px}.history-meta span{font-size:9px}}
+
+
+/* Country-first historical atlas */
+.atlas-country-tabs{display:flex;gap:9px;overflow-x:auto;padding:12px 2px 18px;scrollbar-width:thin}
+.atlas-country-tabs button{flex:0 0 auto;display:flex;align-items:center;gap:9px;border:1px solid rgba(116,205,235,.17);background:rgba(10,28,48,.72);color:#b8d5e7;border-radius:999px;padding:10px 15px;font:inherit;cursor:pointer;transition:all .25s}
+.atlas-country-tabs button small{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 5px;border-radius:20px;background:rgba(103,204,238,.12);color:#8fe4ff;font-size:10px}
+.atlas-country-tabs button.active,.atlas-country-tabs button:hover{border-color:#68dfff;background:rgba(45,142,184,.2);color:#fff;box-shadow:0 0 22px rgba(65,195,235,.14)}
+.atlas-place-grid button{position:relative;overflow:hidden;transition:transform .25s,border-color .25s,background .25s}
+.atlas-place-grid button:hover{transform:translateY(-4px);border-color:rgba(107,220,255,.6);background:rgba(17,48,72,.9)}
+.atlas-place-art{display:grid;place-items:center;height:92px;margin:-4px -4px 12px;border-radius:12px;background:radial-gradient(circle at 50% 75%,rgba(40,150,190,.35),transparent 48%),linear-gradient(145deg,#102a43,#071321 68%,#163b51);border:1px solid rgba(110,209,244,.12)}
+.atlas-place-art i{font-style:normal;font-size:38px;color:#9eeaff;text-shadow:0 0 25px rgba(86,212,255,.65);filter:drop-shadow(0 5px 12px rgba(0,0,0,.5))}
+.atlas-place-grid button strong{display:block;margin:4px 0}
+.atlas-place-grid button small{display:block}
+@media(max-width:700px){.atlas-country-tabs button{padding:9px 12px;font-size:12px}.atlas-place-art{height:78px}}
