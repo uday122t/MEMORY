@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { historicalRecords } from "@/data/historical-records";
 
 const routes = [
   "",
@@ -9,7 +10,8 @@ const routes = [
   "/editorial-standards",
   "/privacy",
   "/terms",
-  ...["cosmos", "earth", "life", "ancient", "science", "future"].map(slug => "/topics/" + slug)
+  ...["cosmos", "earth", "life", "ancient", "science", "future"].map(slug => "/topics/" + slug),
+  ...historicalRecords.map(record => "/atlas/" + record.id)
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
