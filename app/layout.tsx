@@ -7,7 +7,9 @@ export const metadata: Metadata = {
   applicationName: "MEMORY",
   keywords: ["history of the universe", "cosmos", "astronomy", "history", "evolution", "ancient civilizations", "science", "Earth", "digital encyclopedia"],
   openGraph: { type: "website", title: "MEMORY — The Living Archive", description: "A journey through the story of everything, from the birth of the universe to humanity's future.", siteName: "MEMORY" },
-  robots: { index: true, follow: true }
+  robots: { index: true, follow: true },
+  twitter: { card: "summary_large_image", title: "MEMORY — The Living Archive", description: "Explore the story of everything." },
+  manifest: "/manifest.webmanifest"
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
