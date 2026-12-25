@@ -49,7 +49,8 @@ function xyz(lat:number,lon:number,r=5.04){const p=THREE.MathUtils.degToRad(90-l
 export default function HistoricalAtlas3D(){
  const host=useRef<HTMLDivElement>(null); const objects=useRef(new Map<string,THREE.Mesh>()); const [selected,setSelected]=useState("giza"); const [era,setEra]=useState("all"); const [query,setQuery]=useState(""); const [ar,setAr]=useState(true); const [ready,setReady]=useState(false);
  const visible=useMemo(()=>places.filter(p=>(era==="all"||p.era===era)&&((p.name+" "+p.ar+" "+p.region+" "+p.category).toLowerCase().includes(query.toLowerCase()))),[era,query]);
- const current=places.find(p=>p.id===selected)??places[0];\n const hasFullRecord=Boolean(getHistoricalRecord(current.id));
+ const current=places.find(p=>p.id===selected)??places[0];
+ const hasFullRecord=Boolean(getHistoricalRecord(current.id));
  useEffect(()=>{const el=host.current;if(!el)return;let renderer:THREE.WebGLRenderer;try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:"low-power"});}catch{el.innerHTML='<div class="atlas-fallback">3D globe needs WebGL support. Use the location index below.</div>';return;}
  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));renderer.setSize(el.clientWidth,el.clientHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;el.appendChild(renderer.domElement);
  const scene=new THREE.Scene();scene.background=new THREE.Color("#030a15");const camera=new THREE.PerspectiveCamera(42,el.clientWidth/el.clientHeight,.1,100);camera.position.set(0,4,14);
