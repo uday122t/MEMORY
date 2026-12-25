@@ -76,7 +76,7 @@ export default function Home() {
     <main dir={rtl ? "rtl" : "ltr"} className={rtl ? "rtl" : ""}>
       <nav className="nav">
         <a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a>
-        <div className={"nav-links " + (menuOpen ? "nav-links-open" : "")}>{t.nav.map((n, i) => <a key={n} href={["#explore", "#timeline", "#museum", "#library", "#about"][i]} onClick={() => setMenuOpen(false)}>{n}</a>)}</div>
+        <div className={"nav-links " + (menuOpen ? "nav-links-open" : "")}>{t.nav.map((n, i) => <a key={n} href={["#explore", "/timeline", "/museum", "#library", "/about"][i]} onClick={() => setMenuOpen(false)}>{n}</a>)}</div>
         <div className="nav-actions"><button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><Menu size={19}/></button><button className="lang" onClick={() => setLang(rtl ? "en" : "ar")}>{rtl ? "EN" : "عربي"} <ChevronDown size={13}/></button><a className="nav-cta" href="#explore">{t.button}<ArrowUpRight size={15}/></a></div>
       </nav>
 
@@ -120,7 +120,7 @@ export default function Home() {
       </section>
 
       <section className="closing"><div className="closing-glow"/><Sparkles size={25}/><div className="section-label">{rtl ? "رحلتك تبدأ الآن" : "YOUR JOURNEY STARTS HERE"}</div><h2>{t.aboutTitle}</h2><p>{t.aboutText}</p><a className="primary-btn" href="#explore">{t.button}<ArrowRight size={17}/></a></section>
-      <footer><a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a><span>{t.footer}</span><nav className="footer-links"><a href="/about">About</a><a href="/museum">Museum</a><a href="/editorial-standards">Editorial standards</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav><span>© 2026 MEMORY</span></footer>
+      <footer><a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a><span>{t.footer}</span><nav className="footer-links"><a href="/about">About</a><a href="/museum">Museum</a><a href="/timeline">Timeline explorer</a><a href="/editorial-standards">Editorial standards</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav><span>© 2026 MEMORY</span></footer>
     </main>
   );
 }
