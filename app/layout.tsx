@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://memory-universe.vercel.app"),
   title: { default: "MEMORY — The Living Archive of Everything", template: "%s | MEMORY" },
   description: "Explore 13.8 billion years of cosmic history, Earth, life, civilizations, science, and humanity in one living digital encyclopedia.",
   applicationName: "MEMORY",
