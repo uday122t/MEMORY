@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = {\n  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://memory-golelocams-5251.vercel.app"),
   title: { default: "MEMORY — The Living Archive of Everything", template: "%s | MEMORY" },
   description: "Explore 13.8 billion years of cosmic history, Earth, life, civilizations, science, and humanity in one living digital encyclopedia.",
   applicationName: "MEMORY",
