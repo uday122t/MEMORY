@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ArrowDown, ArrowRight, ArrowUpRight, Atom, BookOpen, Globe2, Menu, Orbit, Search, Sparkles, Telescope, Clock3, Dna, Landmark, ChevronDown } from "lucide-react";
 
 const copy = {
@@ -68,6 +68,7 @@ export default function Home() {
   const [filter, setFilter] = useState("all");
   const t = copy[lang];
   const rtl = lang === "ar";
+  useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = rtl ? "rtl" : "ltr"; }, [lang, rtl]);
   const filtered = useMemo(() => articles.filter(a => (filter === "all" || a.category === filter) && (a.en + a.ar + a.tag).toLowerCase().includes(query.toLowerCase())), [filter, query]);
   return (
     <main dir={rtl ? "rtl" : "ltr"} className={rtl ? "rtl" : ""}>
