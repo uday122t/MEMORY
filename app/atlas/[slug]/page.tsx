@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getHistoricalRecord, historicalRecords } from "@/data/historical-records";
 
 export function generateStaticParams() {
-  return historicalRecords.map((record) => ({ slug: record.id }));
+  return [...historicalRecords.map((record) => ({ slug: record.id })), { slug: "constantinople1453" }];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
