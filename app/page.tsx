@@ -110,7 +110,7 @@ export default function Home() {
         <div className="section-label">03 / {rtl ? "مكتبة المعرفة" : "THE KNOWLEDGE LIBRARY"}</div>
         <div className="section-heading"><div><h2>{t.library}</h2><p>{t.librarySub}</p></div><BookOpen size={28}/></div>
         <div className="library-tools"><label className="search-box"><Search size={18}/><input value={query} onChange={e => setQuery(e.target.value)} placeholder={t.search}/></label><div className="filter-row"><button className={filter === "all" ? "active" : ""} onClick={() => setFilter("all")}>{t.all}</button>{topics.map(topic => <button key={topic.id} className={filter === topic.id ? "active" : ""} onClick={() => setFilter(topic.id)}>{rtl ? topic.ar : topic.en}</button>)}</div></div>
-        <div className="article-grid">{filtered.map((a, i) => <a href={"/topics/" + a.category} className="article-card" key={a.en}><div className="article-meta"><span>{a.tag}</span><span>{String(i + 1).padStart(2, "0")}</span></div><h3>{rtl ? a.ar : a.en}</h3><div className="article-foot"><span>{a.time}</span><ArrowUpRight size={17}/></div></article>)}</div>
+        <div className="article-grid">{filtered.map((a, i) => <a href={"/topics/" + a.category} className="article-card" key={a.en}><div className="article-meta"><span>{a.tag}</span><span>{String(i + 1).padStart(2, "0")}</span></div><h3>{rtl ? a.ar : a.en}</h3><div className="article-foot"><span>{a.time}</span><ArrowUpRight size={17}/></div></a>)}</div>
         {filtered.length === 0 && <p className="empty-state">{rtl ? "لا توجد نتائج مطابقة." : "No matching topics found."}</p>}
       </section>
 
