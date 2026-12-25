@@ -1,9 +1,22 @@
 import type { MetadataRoute } from "next";
-const topics = ["cosmos","earth","life","ancient","science","future"];
+
+const routes = [
+  "",
+  "/about",
+  "/museum",
+  "/editorial-standards",
+  "/privacy",
+  "/terms",
+  ...["cosmos", "earth", "life", "ancient", "science", "future"].map(slug => "/topics/" + slug)
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const configured = process.env.NEXT_PUBLIC_SITE_URL;
   if (!configured) return [];
   const base = configured.replace(/\/$/, "");
-  return [{ url: base, lastModified: new Date(), changeFrequency: "weekly", priority: 1 },
-    ...topics.map(slug => ({ url: base + "/topics/" + slug, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 }))];
+  return routes.map((route, index) => ({
+    url: base + route,
+    changeFrequency: route === "" ? "weekly" : "monthly",
+    priority: route === "" ? 1 : route.startsWith("/topics/") ? 0.8 : 0.6
+  }));
 }
