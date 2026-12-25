@@ -107,6 +107,8 @@ export default function Home() {
         <div className="timeline">{milestones.map((m, i) => <article className="milestone" key={m.date}><div className="milestone-date">{rtl ? m.arDate : m.date}</div><div className="milestone-dot">{String(i + 1).padStart(2, "0")}</div><div className="milestone-copy"><h3>{rtl ? m.ar : m.en}</h3><p>{rtl ? m.arText : m.text}</p></div></a>)}</div>
       </section>
 
+      <OrbitExplorer lang={lang}/>
+
       <section className="library-section" id="library">
         <div className="section-label">03 / {rtl ? "مكتبة المعرفة" : "THE KNOWLEDGE LIBRARY"}</div>
         <div className="section-heading"><div><h2>{t.library}</h2><p>{t.librarySub}</p></div><BookOpen size={28}/></div>
