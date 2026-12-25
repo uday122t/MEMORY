@@ -66,6 +66,8 @@ export default function Home() {
   const [lang, setLang] = useState<"en" | "ar">("en");
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("all");
+  const [menuOpen, setMenuOpen] = useState(false);
+  useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr"; }, [lang]);
   const t = copy[lang];
   const rtl = lang === "ar";
   useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = rtl ? "rtl" : "ltr"; }, [lang, rtl]);
@@ -75,7 +77,7 @@ export default function Home() {
       <nav className="nav">
         <a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a>
         <div className="nav-links">{t.nav.map((n, i) => <a key={n} href={["#explore", "#timeline", "/museum", "#library", "#about"][i]}>{n}</a>)}</div>
-        <div className="nav-actions"><button className="lang" onClick={() => setLang(rtl ? "en" : "ar")}>{rtl ? "EN" : "عربي"} <ChevronDown size={13}/></button><a className="nav-cta" href="#explore">{t.button}<ArrowUpRight size={15}/></a></div>
+        <div className="nav-actions"><button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><Menu size={19}/></button><button className="lang" onClick={() => setLang(rtl ? "en" : "ar")}>{rtl ? "EN" : "عربي"} <ChevronDown size={13}/></button><a className="nav-cta" href="#explore">{t.button}<ArrowUpRight size={15}/></a></div>
       </nav>
 
       <section className="hero">
