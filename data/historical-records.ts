@@ -508,6 +508,268 @@ historicalRecords.push(
 }
 );
 
+
+historicalRecords.push(
+{
+ id:"aksum",name:"Aksum",ar:"أكسوم",region:"Africa · Ethiopia and Eritrea",period:"1st–8th centuries CE",coordinates:"14.1310° N, 38.7180° E",
+ overview:"Aksum was a major kingdom in the northern Horn of Africa, linked to Red Sea and Indian Ocean commerce. Its monumental stelae, inscriptions, coinage and churches reveal a state that engaged diplomatically and commercially with the Mediterranean, Arabia and South Asia.",
+ arOverview:"كانت أكسوم مملكة كبرى في شمال القرن الأفريقي، ارتبطت بتجارة البحر الأحمر والمحيط الهندي. تكشف مسلاتها الضخمة ونقوشها وعملاتها وكنائسها عن دولة تواصلت دبلوماسيًا وتجاريًا مع المتوسط والجزيرة العربية وجنوب آسيا.",
+ civilizations:[
+ {en:"Aksumite Kingdom",ar:"مملكة أكسوم",period:"c. 1st–8th centuries CE",detail:"Aksum developed a powerful monarchy, minted coins and controlled important Red Sea connections.",arDetail:"طورت أكسوم ملكية قوية وسكت العملات وسيطرت على صلات مهمة بالبحر الأحمر."},
+ {en:"Christian Aksum",ar:"أكسوم المسيحية",period:"4th century onward",detail:"King Ezana’s conversion is associated with the adoption of Christianity by the royal court.",arDetail:"ارتبط تحول الملك عيزانا باعتناق البلاط الملكي للمسيحية."}
+ ],
+ chronology:[
+ {date:"1st century CE",en:"Aksum emerges in classical accounts as a significant Red Sea power.",ar:"ظهور أكسوم في المصادر الكلاسيكية قوة مهمة على البحر الأحمر."},
+ {date:"4th century CE",en:"King Ezana adopts Christianity and issues Christian inscriptions and coinage.",ar:"اعتناق الملك عيزانا المسيحية وظهور نقوش وعملات مسيحية."},
+ {date:"c. 6th century",en:"Aksum intervenes across the Red Sea in South Arabian affairs.",ar:"تدخل أكسوم عبر البحر الأحمر في شؤون جنوب الجزيرة العربية."},
+ {date:"7th–8th centuries",en:"Trade and political networks shift, and Aksum’s regional role changes.",ar:"تتغير شبكات التجارة والسياسة ويتبدل الدور الإقليمي لأكسوم."}
+ ],
+ conflicts:[
+ {name:"Aksumite intervention in Himyar",ar:"التدخل الأكسومي في حمير",date:"6th century CE",detail:"Aksumite campaigns across the Red Sea were connected to conflicts in South Arabia and the persecution of Christian communities.",arDetail:"ارتبطت الحملات الأكسومية عبر البحر الأحمر بصراعات جنوب الجزيرة العربية واضطهاد جماعات مسيحية."}
+ ],
+ heritage:[
+ {en:"Royal stelae",ar:"المسلات الملكية",detail:"Tall carved stone monuments marked elite burial landscapes and expressed royal status.",arDetail:"حددت المسلات الحجرية المنحوتة مشاهد الدفن النخبوي وعبّرت عن المكانة الملكية."},
+ {en:"Aksumite inscriptions and coins",ar:"النقوش والعملات الأكسومية",detail:"Inscriptions in several languages and coin issues document political authority and international exchange.",arDetail:"توثق النقوش بلغات متعددة والعملات السلطة السياسية والتبادل الدولي."},
+ {en:"Church of St Mary of Zion tradition",ar:"تقليد كنيسة مريم سيدة صهيون",detail:"The site is central to Ethiopian Orthodox religious memory and later architectural history.",arDetail:"يحتل الموقع مكانة مركزية في الذاكرة الدينية الأرثوذكسية الإثيوبية وتاريخ العمارة اللاحق."}
+ ],
+ dailyLife:[
+ {en:"Red Sea trade",ar:"تجارة البحر الأحمر",detail:"Aksumite merchants connected African highlands with Arabia, Egypt, the Mediterranean and Indian Ocean routes.",arDetail:"ربط تجار أكسوم المرتفعات الأفريقية بالجزيرة العربية ومصر والمتوسط وطرق المحيط الهندي."},
+ {en:"Agriculture and state",ar:"الزراعة والدولة",detail:"Highland farming and royal administration supported urban centres and monumental construction.",arDetail:"دعمت زراعة المرتفعات والإدارة الملكية المراكز الحضرية والبناء الضخم."}
+ ],
+ sources:[{label:"UNESCO · Aksum",url:"https://whc.unesco.org/en/list/15/"},{label:"British Museum · Africa",url:"https://www.britishmuseum.org/collection/galleries/africa"}]
+},
+{
+ id:"tenochtitlan",name:"Tenochtitlan",ar:"تينوتشتيتلان",region:"Americas · Basin of Mexico",period:"1325–1521 CE",coordinates:"19.4326° N, 99.1332° W",
+ overview:"Tenochtitlan was the island capital of the Mexica, built in Lake Texcoco and connected to the mainland by causeways. It formed the core of the Triple Alliance empire. Canals, chinampa agriculture, markets, temples and neighbourhood institutions made it one of the largest urban centres in the Americas before the Spanish invasion.",
+ arOverview:"كانت تينوتشتيتلان عاصمة المكسيكا على جزيرة في بحيرة تيكسكوكو، واتصلت باليابسة عبر جسور وطرق مرتفعة. شكلت قلب إمبراطورية التحالف الثلاثي. جعلتها القنوات والزراعة العائمة والأسواق والمعابد ومؤسسات الأحياء من أكبر مدن الأمريكتين قبل الغزو الإسباني.",
+ civilizations:[
+ {en:"Mexica / Aztec Triple Alliance",ar:"المكسيكا / التحالف الثلاثي",period:"1428–1521 CE",detail:"Tenochtitlan led an imperial alliance with Texcoco and Tlacopan, extracting tribute from many subject communities.",arDetail:"قادت تينوتشتيتلان تحالفًا إمبراطوريًا مع تيكسكوكو وتلاكوپان وجمعت الجزية من مجتمعات خاضعة كثيرة."},
+ {en:"Colonial Mexico City",ar:"مكسيكو سيتي الاستعمارية",period:"From 1521",detail:"Spanish authorities built a colonial capital over and around the former island city, reusing and transforming its urban landscape.",arDetail:"أنشأت السلطات الإسبانية عاصمة استعمارية فوق المدينة الجزيرية السابقة وحولها، وأعادت استخدام مشهدها العمراني وتغييره."}
+ ],
+ chronology:[
+ {date:"1325 (traditional)",en:"Foundation of Tenochtitlan on an island in Lake Texcoco.",ar:"التاريخ التقليدي لتأسيس تينوتشتيتلان على جزيرة في بحيرة تيكسكوكو."},
+ {date:"1428",en:"The Triple Alliance is formed and Tenochtitlan becomes its dominant partner.",ar:"تأسيس التحالف الثلاثي وصعود تينوتشتيتلان شريكًا مهيمنًا."},
+ {date:"1519",en:"Hernán Cortés and Spanish forces arrive in the Basin of Mexico.",ar:"وصول هرنان كورتيس والقوات الإسبانية إلى حوض المكسيك."},
+ {date:"1521",en:"After a siege, Tenochtitlan falls and the colonial city begins to emerge.",ar:"سقوط تينوتشتيتلان بعد حصار وبدء تشكل المدينة الاستعمارية."}
+ ],
+ conflicts:[
+ {name:"Spanish–Mexica War and siege",ar:"الحرب الإسبانية المكسيكية والحصار",date:"1519–1521",detail:"Spanish forces allied with Indigenous opponents of Mexica rule. The siege, disease and warfare destroyed the imperial capital and transformed the region.",arDetail:"تحالفت القوات الإسبانية مع خصوم محليين لحكم المكسيكا. أدى الحصار والأوبئة والقتال إلى تدمير العاصمة الإمبراطورية وتحول المنطقة."}
+ ],
+ heritage:[
+ {en:"Templo Mayor",ar:"المعبد الأكبر",detail:"The principal ceremonial precinct of Tenochtitlan, dedicated to Huitzilopochtli and Tlaloc.",arDetail:"المركز الاحتفالي الرئيسي في تينوتشتيتلان، والمخصص لهويتزيلوبوشتلي وتلالوك."},
+ {en:"Causeways and canals",ar:"الجسور والقنوات",detail:"Raised causeways, bridges and canals connected the island capital to the lake basin.",arDetail:"ربطت الجسور المرتفعة والممرات والقنوات العاصمة الجزيرية بحوض البحيرة."},
+ {en:"Chinampa fields",ar:"الحقول العائمة",detail:"Intensive raised-field agriculture helped feed a dense urban population.",arDetail:"ساعدت الزراعة المكثفة في الحقول المرتفعة على إطعام سكان المدينة الكثيفين."}
+ ],
+ dailyLife:[
+ {en:"Markets and tribute",ar:"الأسواق والجزية",detail:"The Tlatelolco market and tribute networks brought food, textiles, raw materials and luxury goods into the capital.",arDetail:"جلب سوق تلاتيلولكو وشبكات الجزية الغذاء والمنسوجات والمواد الخام والسلع الفاخرة إلى العاصمة."},
+ {en:"Neighbourhood organization",ar:"تنظيم الأحياء",detail:"Calpulli institutions organized land, obligations, local identity and collective work.",arDetail:"نظمت مؤسسات الكالبولي الأراضي والواجبات والهوية المحلية والعمل الجماعي."}
+ ],
+ sources:[{label:"Templo Mayor Museum / INAH",url:"https://www.inah.gob.mx/"},{label:"The Metropolitan Museum of Art · Aztec art",url:"https://www.metmuseum.org/toah/hd/azte/hd_azte.htm"},{label:"UNESCO · Historic Centre of Mexico City",url:"https://whc.unesco.org/en/list/412/"}]
+},
+{
+ id:"greatZimbabwe",name:"Great Zimbabwe",ar:"زيمبابوي العظمى",region:"Africa · Zimbabwe",period:"11th–15th centuries CE",coordinates:"20.2670° S, 30.9330° E",
+ overview:"Great Zimbabwe was a major stone-built political and trading centre associated with Shona-speaking communities. Its dry-stone walls, hill complex and valley enclosures demonstrate sophisticated construction and social organization. Gold and other regional goods connected the settlement to Indian Ocean trade networks.",
+ arOverview:"كانت زيمبابوي العظمى مركزًا سياسيًا وتجاريًا كبيرًا مبنيًا بالحجر ومرتبطًا بمجتمعات ناطقة بالشونا. تكشف جدرانها الحجرية الجافة ومجمع التل والحظائر في الوادي عن مهارة معمارية وتنظيم اجتماعي متقدم. ربط الذهب وسلع إقليمية أخرى المستوطنة بشبكات تجارة المحيط الهندي.",
+ civilizations:[
+ {en:"Shona-speaking societies",ar:"المجتمعات الناطقة بالشونا",period:"Medieval period",detail:"Local communities developed a powerful centre supported by cattle wealth, agriculture, craft and trade.",arDetail:"طورت المجتمعات المحلية مركزًا قويًا دعمته الثروة الحيوانية والزراعة والحرف والتجارة."},
+ {en:"Zimbabwe state",ar:"دولة زيمبابوي",period:"c. 13th–15th centuries",detail:"Great Zimbabwe was a royal and ceremonial centre within a wider regional political system.",arDetail:"كانت زيمبابوي العظمى مركزًا ملكيًا واحتفاليًا ضمن نظام سياسي إقليمي أوسع."}
+ ],
+ chronology:[
+ {date:"11th century",en:"Stone construction and settlement growth become visible.",ar:"ظهور البناء الحجري ونمو الاستيطان."},
+ {date:"13th–14th centuries",en:"Great Zimbabwe reaches its major period as a political and trading centre.",ar:"بلوغ زيمبابوي العظمى ذروة دورها السياسي والتجاري."},
+ {date:"15th century",en:"The main political centre shifts; regional successor states grow.",ar:"انتقال المركز السياسي الرئيسي ونمو دول إقليمية لاحقة."},
+ {date:"1986",en:"Great Zimbabwe is inscribed on the UNESCO World Heritage List.",ar:"إدراج زيمبابوي العظمى على قائمة التراث العالمي."}
+ ],
+ conflicts:[
+ {name:"Political transition and dispersal",ar:"التحول السياسي وانتقال المراكز",date:"15th century",detail:"The reasons for the shift away from Great Zimbabwe are debated and likely include political, economic and environmental factors rather than one decisive battle.",arDetail:"أسباب انتقال المركز من زيمبابوي العظمى محل نقاش، ويرجح أنها شملت عوامل سياسية واقتصادية وبيئية لا معركة فاصلة واحدة."}
+ ],
+ heritage:[
+ {en:"Great Enclosure",ar:"الحظيرة الكبرى",detail:"A monumental dry-stone enclosure with a distinctive conical tower and carefully coursed walls.",arDetail:"حظيرة ضخمة مبنية بالحجر الجاف تضم برجًا مخروطيًا وجدرانًا مرصوفة بعناية."},
+ {en:"Hill Complex",ar:"مجمع التل",detail:"A complex of stone walls and spaces associated with elite and ceremonial activities.",arDetail:"مجمع من الجدران والمساحات الحجرية ارتبط بالأنشطة النخبوية والاحتفالية."},
+ {en:"Zimbabwe birds",ar:"طيور زيمبابوي",detail:"Soapstone bird sculptures became powerful symbols of the site and modern national identity.",arDetail:"أصبحت منحوتات الطيور من حجر الصابون رموزًا قوية للموقع والهوية الوطنية الحديثة."}
+ ],
+ dailyLife:[
+ {en:"Cattle and agriculture",ar:"الماشية والزراعة",detail:"Livestock, farming and local production formed an important base for wealth and authority.",arDetail:"شكلت الماشية والزراعة والإنتاج المحلي أساسًا مهمًا للثروة والسلطة."},
+ {en:"Indian Ocean exchange",ar:"التبادل مع المحيط الهندي",detail:"Imported ceramics and glass beads show connections to coastal trading networks.",arDetail:"تشير الخزفيات المستوردة والخرز الزجاجي إلى صلات بشبكات التجارة الساحلية."}
+ ],
+ sources:[{label:"UNESCO · Great Zimbabwe",url:"https://whc.unesco.org/en/list/364/"},{label:"National Museums and Monuments of Zimbabwe",url:"https://www.nmmz.co.zw/"}]
+},
+{
+ id:"kyoto",name:"Kyoto",ar:"كيوتو",region:"Asia · Japan",period:"794 CE to present",coordinates:"35.0116° N, 135.7681° E",
+ overview:"Kyoto served as Japan’s imperial capital for more than a thousand years. Its palaces, Buddhist temples, Shinto shrines, gardens, craft districts and historic streets reflect court culture, warrior governments, religious institutions and urban life. The city was repeatedly reshaped by fires, warfare and political change.",
+ arOverview:"كانت كيوتو عاصمة اليابان الإمبراطورية لأكثر من ألف عام. تعكس قصورها ومعابدها البوذية ومزاراتها الشنتوية وحدائقها وأحياء الحرف وشوارعها التاريخية ثقافة البلاط وحكومات المحاربين والمؤسسات الدينية والحياة الحضرية. أعادت الحرائق والحروب والتحولات السياسية تشكيل المدينة مرارًا.",
+ civilizations:[
+ {en:"Heian court",ar:"بلاط هييان",period:"794–1185",detail:"The capital became a centre of aristocratic literature, art, ritual and court politics.",arDetail:"أصبحت العاصمة مركزًا لأدب النخبة والفنون والطقوس وسياسة البلاط."},
+ {en:"Samurai governments",ar:"حكومات الساموراي",period:"12th–19th centuries",detail:"Although military governments often ruled from elsewhere, Kyoto retained the imperial court and major cultural institutions.",arDetail:"رغم أن الحكومات العسكرية حكمت غالبًا من أماكن أخرى، احتفظت كيوتو بالبلاط الإمبراطوري ومؤسسات ثقافية كبرى."},
+ {en:"Modern Japan",ar:"اليابان الحديثة",period:"From 1868",detail:"The imperial court moved to Tokyo, while Kyoto developed as a major cultural and educational city.",arDetail:"انتقل البلاط الإمبراطوري إلى طوكيو، بينما تطورت كيوتو مدينة ثقافية وتعليمية كبرى."}
+ ],
+ chronology:[
+ {date:"794",en:"Emperor Kanmu establishes the capital Heian-kyō.",ar:"تأسيس الإمبراطور كانمو العاصمة هييان-كيو."},
+ {date:"1467–1477",en:"The Ōnin War devastates much of Kyoto.",ar:"تدمير أجزاء واسعة من كيوتو خلال حرب أونين."},
+ {date:"1603",en:"The Tokugawa shogunate is established in Edo; Kyoto remains the imperial seat.",ar:"تأسيس شوغونية توكوغاوا في إيدو مع بقاء البلاط الإمبراطوري في كيوتو."},
+ {date:"1868",en:"The imperial court relocates to Tokyo during the Meiji Restoration.",ar:"انتقال البلاط الإمبراطوري إلى طوكيو خلال إصلاحات ميجي."},
+ {date:"1994",en:"Historic Monuments of Ancient Kyoto are inscribed by UNESCO.",ar:"إدراج المعالم التاريخية لكيوتو القديمة على قائمة اليونسكو."}
+ ],
+ conflicts:[
+ {name:"Ōnin War",ar:"حرب أونين",date:"1467–1477",detail:"A succession conflict expanded into a devastating civil war that damaged Kyoto and weakened the Muromachi shogunate.",arDetail:"تحول نزاع على الخلافة إلى حرب أهلية مدمرة أضرت بكيوتو وأضعفت شوغونية موروماتشي."},
+ {name:"Boshin War and Meiji transition",ar:"حرب بوشين والتحول إلى ميجي",date:"1868–1869",detail:"The end of the Tokugawa shogunate and restoration of imperial rule transformed Japan’s political order; Kyoto was central to the transition.",arDetail:"أنهت حرب بوشين شوغونية توكوغاوا وأعادت الحكم الإمبراطوري، وكانت كيوتو مركزًا للتحول."}
+ ],
+ heritage:[
+ {en:"Kiyomizu-dera",ar:"كيوميزو ديرا",detail:"A historic Buddhist temple known for its wooden terrace and hillside setting.",arDetail:"معبد بوذي تاريخي يشتهر بشرفته الخشبية وموقعه على التل."},
+ {en:"Kinkaku-ji",ar:"كينكاكو-جي",detail:"The Golden Pavilion, a landmark of later medieval Japanese architecture and garden design.",arDetail:"الجناح الذهبي، معلم للعمارة اليابانية الوسيطة المتأخرة وتصميم الحدائق."},
+ {en:"Nijō Castle",ar:"قلعة نيجو",detail:"A Tokugawa-era castle complex associated with shogunal authority in Kyoto.",arDetail:"مجمع قلعة من عصر توكوغاوا ارتبط بسلطة الشوغون في كيوتو."}
+ ],
+ dailyLife:[
+ {en:"Court culture and literature",ar:"ثقافة البلاط والأدب",detail:"Poetry, calligraphy, clothing, ceremony and diaries shaped the city’s elite culture.",arDetail:"شكّلت القصائد والخط والملابس والطقوس واليوميات ثقافة النخبة في المدينة."},
+ {en:"Craft districts and festivals",ar:"أحياء الحرف والمهرجانات",detail:"Textiles, ceramics, cuisine and annual festivals remain important parts of Kyoto’s urban identity.",arDetail:"تظل المنسوجات والخزف والمطبخ والمهرجانات السنوية أجزاء مهمة من هوية كيوتو."}
+ ],
+ sources:[{label:"UNESCO · Historic Monuments of Ancient Kyoto",url:"https://whc.unesco.org/en/list/688/"},{label:"Kyoto National Museum",url:"https://www.kyohaku.go.jp/eng/"},{label:"Kyoto City Official Travel Guide",url:"https://kyoto.travel/en/"}]
+},
+{
+ id:"stonehenge",name:"Stonehenge",ar:"ستونهنج",region:"Europe · England",period:"Neolithic and Bronze Age",coordinates:"51.1789° N, 1.8262° W",
+ overview:"Stonehenge is a prehistoric monument developed in several phases over many centuries. Its stone circle belongs to a wider ritual landscape of earthworks, burial mounds, avenues and settlements on Salisbury Plain. Archaeology has transformed understanding of the monument, while its precise meanings remain debated.",
+ arOverview:"ستونهنج نصب من عصور ما قبل التاريخ تطور عبر مراحل متعددة على مدى قرون. تنتمي الدائرة الحجرية إلى مشهد طقسي أوسع يضم السواتر الترابية وتلال الدفن والطرق والمستوطنات في سهل سالزبري. غيّر علم الآثار فهمنا للموقع، بينما تظل دلالاته الدقيقة موضع نقاش.",
+ civilizations:[
+ {en:"Neolithic communities",ar:"مجتمعات العصر الحجري الحديث",period:"c. 4000–2500 BCE",detail:"Farming communities built earthworks and developed ceremonial landscapes across southern Britain.",arDetail:"أنشأت المجتمعات الزراعية سواتر ترابية ومشاهد احتفالية في جنوب بريطانيا."},
+ {en:"Late Neolithic and Bronze Age societies",ar:"مجتمعات أواخر العصر الحجري الحديث والبرونزي",period:"c. 2500–1500 BCE",detail:"The stone monument was erected and modified as burial and ceremonial practices changed.",arDetail:"أقيم النصب الحجري وتغير مع تطور ممارسات الدفن والطقوس."}
+ ],
+ chronology:[
+ {date:"c. 3000 BCE",en:"A circular ditch and bank are created at the site.",ar:"إنشاء خندق وساتر دائريين في الموقع."},
+ {date:"c. 2600–2400 BCE",en:"Major phases of stone construction take place.",ar:"تنفيذ مراحل رئيسية من البناء الحجري."},
+ {date:"c. 2400–1600 BCE",en:"Further modifications and burials occur in the wider landscape.",ar:"حدوث تعديلات إضافية وعمليات دفن في المشهد المحيط."},
+ {date:"1986",en:"Stonehenge and Avebury are inscribed on the UNESCO World Heritage List.",ar:"إدراج ستونهنج وأفبري على قائمة التراث العالمي."}
+ ],
+ conflicts:[
+ {name:"No single documented battle",ar:"لا توجد معركة تاريخية موثقة واحدة",date:"Prehistoric period",detail:"The monument predates written records in Britain. Claims that it was built for a specific battle or a single known ruler are not supported by firm evidence.",arDetail:"يسبق النصب السجلات المكتوبة في بريطانيا. ولا تدعم الأدلة الجازمة الادعاءات بأنه بُني لمعركة محددة أو لحاكم معروف بعينه."}
+ ],
+ heritage:[
+ {en:"Sarsen circle and trilithons",ar:"دائرة أحجار السارسن والثلاثيات",detail:"Large upright stones and lintels form the iconic architecture of the monument.",arDetail:"تشكل الأحجار القائمة والعتبات الأفقية العمارة الأيقونية للنصب."},
+ {en:"Bluestones",ar:"الأحجار الزرقاء",detail:"Smaller stones transported from Wales reveal remarkable prehistoric movement and planning.",arDetail:"تكشف الأحجار الأصغر المنقولة من ويلز عن حركة وتخطيط مدهشين في عصور ما قبل التاريخ."},
+ {en:"Wider ceremonial landscape",ar:"المشهد الاحتفالي الأوسع",detail:"Nearby earthworks and burial sites show Stonehenge was part of a connected sacred landscape.",arDetail:"توضح السواتر ومواقع الدفن القريبة أن ستونهنج كان جزءًا من مشهد مقدس مترابط."}
+ ],
+ dailyLife:[
+ {en:"Farming and seasonal gatherings",ar:"الزراعة والتجمعات الموسمية",detail:"Archaeological evidence from the wider region points to farming communities and gatherings that brought people together.",arDetail:"تشير الأدلة الأثرية في المنطقة إلى مجتمعات زراعية وتجمعات جمعت الناس في مناسبات مختلفة."},
+ {en:"Long-distance movement",ar:"الحركة لمسافات بعيدة",detail:"The movement of stones and people indicates networks extending well beyond the immediate site.",arDetail:"يشير نقل الأحجار وحركة الناس إلى شبكات امتدت بعيدًا عن الموقع نفسه."}
+ ],
+ sources:[{label:"UNESCO · Stonehenge, Avebury and Associated Sites",url:"https://whc.unesco.org/en/list/373/"},{label:"English Heritage · Stonehenge",url:"https://www.english-heritage.org.uk/visit/places/stonehenge/"},{label:"Historic England",url:"https://historicengland.org.uk/"}]
+},
+{
+ id:"teotihuacan",name:"Teotihuacan",ar:"تيوتيهواكان",region:"Americas · Central Mexico",period:"c. 1st–7th centuries CE",coordinates:"19.6925° N, 98.8438° W",
+ overview:"Teotihuacan was one of the largest cities in the ancient Americas. Its monumental Avenue of the Dead, pyramids, apartment compounds and murals reveal a carefully planned metropolis with far-reaching political and commercial connections. Its inhabitants were diverse, and the city’s later influence extended across Mesoamerica.",
+ arOverview:"كانت تيوتيهواكان من أكبر مدن الأمريكتين القديمة. تكشف جادة الموتى وأهراماتها ومجمعاتها السكنية وجدارياتها عن مدينة مخططة بعناية ذات صلات سياسية وتجارية بعيدة. كان سكانها متنوعين، وامتد تأثير المدينة اللاحق عبر أمريكا الوسطى.",
+ civilizations:[
+ {en:"Teotihuacan urban civilization",ar:"حضارة تيوتيهواكان الحضرية",period:"c. 1st–7th centuries CE",detail:"The city developed a distinctive urban plan, monumental architecture and regional influence without a securely known ruling dynasty.",arDetail:"طورت المدينة تخطيطًا عمرانيًا مميزًا وعمارة ضخمة ونفوذًا إقليميًا، دون معرفة مؤكدة بسلالة حاكمة."},
+ {en:"Post-Teotihuacan Mesoamerica",ar:"أمريكا الوسطى بعد تيوتيهواكان",period:"After 7th century",detail:"Later societies remembered and reused the city’s monuments and symbols.",arDetail:"استحضرت مجتمعات لاحقة معالم المدينة ورموزها وأعادت استخدامها."}
+ ],
+ chronology:[
+ {date:"c. 100 BCE–100 CE",en:"The city expands and its major ceremonial axis develops.",ar:"توسع المدينة وتطور محورها الاحتفالي الرئيسي."},
+ {date:"c. 200–450 CE",en:"The Pyramid of the Sun, Pyramid of the Moon and major compounds define the urban landscape.",ar:"تحديد المشهد العمراني بهرم الشمس وهرم القمر والمجمعات الكبرى."},
+ {date:"c. 550–650 CE",en:"Fire, political disruption and population decline transform the city; causes remain debated.",ar:"حرائق واضطرابات سياسية وتراجع سكاني تغير المدينة، وما زالت الأسباب محل نقاش."},
+ {date:"1987",en:"The archaeological zone is inscribed on the UNESCO World Heritage List.",ar:"إدراج المنطقة الأثرية على قائمة التراث العالمي."}
+ ],
+ conflicts:[
+ {name:"Urban crisis and destruction",ar:"الأزمة الحضرية والدمار",date:"6th–7th centuries CE",detail:"Evidence of burning in elite and ceremonial areas accompanies political and demographic change, but the exact causes and sequence remain debated.",arDetail:"ترافق أدلة الحرق في مناطق نخبوية واحتفالية مع تغير سياسي وسكاني، لكن الأسباب والتسلسل الدقيقين ما زالا محل نقاش."}
+ ],
+ heritage:[
+ {en:"Pyramid of the Sun",ar:"هرم الشمس",detail:"One of the largest pyramidal structures in the ancient Americas, aligned with the city’s ceremonial plan.",arDetail:"أحد أكبر المنشآت الهرمية في الأمريكتين القديمة، ومتصل بالتخطيط الاحتفالي للمدينة."},
+ {en:"Pyramid of the Moon",ar:"هرم القمر",detail:"A major monument closing the northern end of the Avenue of the Dead.",arDetail:"معلم رئيسي يحدد الطرف الشمالي لجادة الموتى."},
+ {en:"Avenue of the Dead and apartment compounds",ar:"جادة الموتى والمجمعات السكنية",detail:"The avenue and residential compounds reveal planning, neighbourhood life and social diversity.",arDetail:"تكشف الجادة والمجمعات السكنية عن التخطيط وحياة الأحياء والتنوع الاجتماعي."}
+ ],
+ dailyLife:[
+ {en:"Neighbourhood diversity",ar:"تنوع الأحياء",detail:"Residential compounds and foreign quarters indicate migration and multiple cultural communities.",arDetail:"تشير المجمعات السكنية والأحياء ذات الأصول الخارجية إلى الهجرة وتعدد الجماعات الثقافية."},
+ {en:"Obsidian and trade",ar:"حجر السبج والتجارة",detail:"Obsidian craft production and exchange connected the city to distant regions.",arDetail:"ربط إنتاج حجر السبج وتداوله المدينة بمناطق بعيدة."}
+ ],
+ sources:[{label:"UNESCO · Pre-Hispanic City of Teotihuacan",url:"https://whc.unesco.org/en/list/414/"},{label:"INAH · Zona Arqueológica de Teotihuacan",url:"https://www.inah.gob.mx/zonas/23-zona-arqueologica-de-teotihuacan"}]
+},
+{
+ id:"indus",name:"Mohenjo-daro",ar:"موهينجو دارو",region:"Asia · Sindh, Pakistan",period:"Indus Civilization, c. 2600–1900 BCE",coordinates:"27.3290° N, 68.1380° E",
+ overview:"Mohenjo-daro was a major urban centre of the Indus Civilization. Its standardized bricks, street grid, drainage, wells, craft areas and large public structures demonstrate sophisticated urban planning. The Indus script remains undeciphered, and the political organization of the civilization is still debated.",
+ arOverview:"كانت موهينجو دارو مركزًا حضريًا كبيرًا لحضارة وادي السند. تكشف قوالب الطوب الموحدة وشبكة الشوارع والمصارف والآبار ومناطق الحرف والمنشآت العامة عن تخطيط حضري متقدم. ما زال خط السند غير مفكوك، كما أن التنظيم السياسي للحضارة موضع نقاش.",
+ civilizations:[
+ {en:"Indus Civilization",ar:"حضارة وادي السند",period:"c. 2600–1900 BCE",detail:"Mohenjo-daro was part of a wide network of planned cities and settlements across the Indus region.",arDetail:"كانت موهينجو دارو جزءًا من شبكة واسعة من المدن والمستوطنات المخططة في منطقة السند."},
+ {en:"Late Harappan communities",ar:"مجتمعات هارابا المتأخرة",period:"After c. 1900 BCE",detail:"Urban systems changed and populations shifted toward smaller and more dispersed settlements.",arDetail:"تغيرت الأنظمة الحضرية وانتقلت جماعات سكانية إلى مستوطنات أصغر وأكثر تفرقًا."}
+ ],
+ chronology:[
+ {date:"c. 2600 BCE",en:"Mature urban phase of the Indus Civilization develops.",ar:"تطور المرحلة الحضرية الناضجة لحضارة وادي السند."},
+ {date:"c. 2500 BCE",en:"Major streets, drainage systems and public structures are in use.",ar:"استخدام الشوارع الرئيسية وأنظمة الصرف والمنشآت العامة."},
+ {date:"c. 1900 BCE",en:"The urban system transforms across the Indus region.",ar:"تحول النظام الحضري في أنحاء منطقة السند."},
+ {date:"1980",en:"Mohenjo-daro is inscribed on the UNESCO World Heritage List.",ar:"إدراج موهينجو دارو على قائمة التراث العالمي."}
+ ],
+ conflicts:[
+ {name:"No established conquest narrative",ar:"لا توجد رواية فتح مؤكدة",date:"c. 1900 BCE",detail:"The transformation of Indus cities is linked to multiple environmental, economic and social factors. Older invasion explanations are not accepted as a simple established account.",arDetail:"يرتبط تحول مدن السند بعوامل بيئية واقتصادية واجتماعية متعددة. ولا تُقبل تفسيرات الغزو القديمة بوصفها رواية بسيطة محسومة."}
+ ],
+ heritage:[
+ {en:"Great Bath",ar:"الحمام الكبير",detail:"A carefully constructed water installation whose exact function is still debated.",arDetail:"منشأة مائية متقنة البناء، وما زالت وظيفتها الدقيقة موضع نقاش."},
+ {en:"Street grid and drainage",ar:"شبكة الشوارع والصرف",detail:"Standardized urban blocks, drains and wells reveal coordinated planning.",arDetail:"تكشف الكتل العمرانية الموحدة والمصارف والآبار عن تخطيط منسق."},
+ {en:"Craft and seal evidence",ar:"شواهد الحرف والأختام",detail:"Seals, beads, ceramics and metal objects reveal specialized production and exchange.",arDetail:"تكشف الأختام والخرز والخزف والأدوات المعدنية عن إنتاج متخصص وتبادل."}
+ ],
+ dailyLife:[
+ {en:"Water and sanitation",ar:"المياه والصرف الصحي",detail:"Wells and household drains were integrated into many residential areas.",arDetail:"دُمجت الآبار ومصارف المنازل في مناطق سكنية كثيرة."},
+ {en:"Trade and standardization",ar:"التجارة والمعايير",detail:"Weights, seals and craft goods suggest shared standards across a large exchange network.",arDetail:"تشير الأوزان والأختام والمنتجات الحرفية إلى معايير مشتركة عبر شبكة تبادل واسعة."}
+ ],
+ sources:[{label:"UNESCO · Archaeological Ruins at Moenjodaro",url:"https://whc.unesco.org/en/list/138/"},{label:"Harappa.com · Indus Civilization",url:"https://www.harappa.com/"},{label:"British Museum · South Asia",url:"https://www.britishmuseum.org/collection/galleries/south-asia"}]
+},
+{
+ id:"versailles",name:"Palace of Versailles",ar:"قصر فرساي",region:"Europe · France",period:"17th century to present",coordinates:"48.8049° N, 2.1204° E",
+ overview:"Versailles evolved from a hunting lodge into the principal royal residence of the French monarchy under Louis XIV. Its palace, gardens, fountains and court institutions embodied royal power and shaped European court culture. The site later became central to the French Revolution and major diplomatic history.",
+ arOverview:"تطور فرساي من نزل للصيد إلى المقر الملكي الرئيسي للملكية الفرنسية في عهد لويس الرابع عشر. جسّد القصر وحدائقه ونوافيره ومؤسسات البلاط السلطة الملكية وأثر في ثقافة البلاطات الأوروبية. أصبح الموقع لاحقًا محورًا للثورة الفرنسية وتاريخ دبلوماسي مهم.",
+ civilizations:[
+ {en:"Bourbon monarchy",ar:"الملكية البوربونية",period:"17th–18th centuries",detail:"Versailles became the centre of royal government, ceremony and aristocratic competition.",arDetail:"أصبحت فرساي مركز الحكم الملكي والاحتفالات والتنافس الأرستقراطي."},
+ {en:"Revolutionary and republican France",ar:"فرنسا الثورية والجمهورية",period:"From 1789",detail:"The royal family left Versailles during the Revolution, and the palace’s role changed.",arDetail:"غادرت العائلة الملكية فرساي خلال الثورة وتغير دور القصر."}
+ ],
+ chronology:[
+ {date:"1623",en:"Louis XIII builds a hunting lodge at Versailles.",ar:"بناء لويس الثالث عشر نزلًا للصيد في فرساي."},
+ {date:"1661 onward",en:"Louis XIV undertakes major palace and garden expansion.",ar:"بدء لويس الرابع عشر توسعات كبرى للقصر والحدائق."},
+ {date:"1682",en:"The royal court and government are established at Versailles.",ar:"استقرار البلاط والحكومة الملكية في فرساي."},
+ {date:"1789",en:"The royal family is forced to leave Versailles during the Revolution.",ar:"إجبار العائلة الملكية على مغادرة فرساي خلال الثورة."},
+ {date:"1919",en:"The Treaty of Versailles is signed in the Hall of Mirrors.",ar:"توقيع معاهدة فرساي في قاعة المرايا."}
+ ],
+ conflicts:[
+ {name:"French Revolution",ar:"الثورة الفرنسية",date:"1789",detail:"The October Days forced the royal family to Paris and ended Versailles’ role as the everyday seat of the monarchy.",arDetail:"أجبرت أحداث أكتوبر العائلة الملكية على الانتقال إلى باريس وأنهت دور فرساي مقرًا يوميًا للملكية."},
+ {name:"Treaty of Versailles",ar:"معاهدة فرساي",date:"1919",detail:"The treaty formally ended the state of war between Germany and the Allied powers after World War I and reshaped European diplomacy.",arDetail:"أنهت المعاهدة رسميًا حالة الحرب بين ألمانيا وقوى الحلفاء بعد الحرب العالمية الأولى وأعادت تشكيل الدبلوماسية الأوروبية."}
+ ],
+ heritage:[
+ {en:"Hall of Mirrors",ar:"قاعة المرايا",detail:"A ceremonial gallery designed to project royal magnificence and diplomatic power.",arDetail:"قاعة احتفالية صممت لإظهار عظمة الملك والسلطة الدبلوماسية."},
+ {en:"Royal apartments",ar:"الشقق الملكية",detail:"Rooms structured around court ritual, access and hierarchy.",arDetail:"غرف نظمت وفق طقوس البلاط ودرجات الوصول والتسلسل الهرمي."},
+ {en:"Gardens and fountains",ar:"الحدائق والنوافير",detail:"A vast designed landscape that expressed order, geometry and control over nature.",arDetail:"مشهد مصمم واسع عبّر عن النظام والهندسة والسيطرة على الطبيعة."}
+ ],
+ dailyLife:[
+ {en:"Court ritual",ar:"طقوس البلاط",detail:"Daily ceremonies regulated access to the monarch and structured elite life.",arDetail:"نظمت الاحتفالات اليومية الوصول إلى الملك وشكلت حياة النخبة."},
+ {en:"Labour and maintenance",ar:"العمل والصيانة",detail:"Thousands of workers, artisans and gardeners maintained the palace and its grounds.",arDetail:"حافظ آلاف العمال والحرفيين والبستانيين على القصر وحدائقه."}
+ ],
+ sources:[{label:"UNESCO · Palace and Park of Versailles",url:"https://whc.unesco.org/en/list/83/"},{label:"Palace of Versailles official site",url:"https://en.chateauversailles.fr/"}]
+},
+{
+ id:"industrial",name:"Industrial Revolution · Manchester",ar:"الثورة الصناعية · مانشستر",region:"Europe · Britain",period:"c. 1760–19th century",coordinates:"53.4808° N, 2.2426° W",
+ overview:"The Industrial Revolution was a broad transformation rather than a single archaeological site. Manchester became one of its emblematic centres through textile manufacturing, steam power, canals, railways, factories and rapid urban growth. The transformation reshaped labour, class relations, global trade and the environment.",
+ arOverview:"كانت الثورة الصناعية تحولًا واسعًا وليست موقعًا أثريًا واحدًا. أصبحت مانشستر أحد مراكزها الرمزية عبر صناعة النسيج والطاقة البخارية والقنوات والسكك الحديدية والمصانع والنمو الحضري السريع. أعاد هذا التحول تشكيل العمل والعلاقات الطبقية والتجارة العالمية والبيئة.",
+ civilizations:[
+ {en:"Early industrial Britain",ar:"بريطانيا الصناعية المبكرة",period:"c. 1760–1830",detail:"Mechanized textile production, coal energy and factory organization changed manufacturing.",arDetail:"غيّرت صناعة النسيج الميكانيكية وطاقة الفحم وتنظيم المصانع أساليب الإنتاج."},
+ {en:"Industrial and urban society",ar:"المجتمع الصناعي والحضري",period:"19th century",detail:"Railways, mass production and expanding cities transformed work and everyday life.",arDetail:"حوّلت السكك الحديدية والإنتاج الواسع والمدن المتوسعة العمل والحياة اليومية."}
+ ],
+ chronology:[
+ {date:"1730s–1760s",en:"Canal building and textile innovation accelerate in Britain.",ar:"تسارع بناء القنوات والابتكار في صناعة النسيج ببريطانيا."},
+ {date:"1760s–1780s",en:"Spinning and steam technologies spread through manufacturing.",ar:"انتشار تقنيات الغزل والطاقة البخارية في التصنيع."},
+ {date:"1830",en:"The Liverpool and Manchester Railway opens.",ar:"افتتاح سكة حديد ليفربول ومانشستر."},
+ {date:"19th century",en:"Industrial urbanization spreads across Europe and beyond.",ar:"انتشار التحضر الصناعي في أوروبا وخارجها."}
+ ],
+ conflicts:[
+ {name:"Luddite disturbances",ar:"اضطرابات اللوديين",date:"1811–1816",detail:"Workers attacked some machinery and workplaces amid wage pressure, insecurity and resistance to changing labour conditions.",arDetail:"هاجم عمال بعض الآلات وأماكن العمل وسط ضغوط الأجور وانعدام الأمان ومقاومة تغير ظروف العمل."},
+ {name:"Chartist movement",ar:"الحركة الشارتية",date:"1830s–1840s",detail:"Mass political mobilization demanded broader democratic representation and reflected tensions in industrial society.",arDetail:"طالبت تعبئة سياسية واسعة بتمثيل ديمقراطي أكبر وعكست توترات المجتمع الصناعي."}
+ ],
+ heritage:[
+ {en:"Cotton mills",ar:"مصانع القطن",detail:"Multi-storey mills concentrated machinery, labour and power systems in new industrial buildings.",arDetail:"جمعت مصانع متعددة الطوابق الآلات والعمال وأنظمة الطاقة في مبانٍ صناعية جديدة."},
+ {en:"Canals and railways",ar:"القنوات والسكك الحديدية",detail:"Transport infrastructure moved raw cotton, coal, machinery and finished textiles.",arDetail:"نقلت البنية التحتية القطن الخام والفحم والآلات والمنسوجات المصنعة."},
+ {en:"Workers’ housing",ar:"مساكن العمال",detail:"Rapid growth created dense housing and major public-health challenges.",arDetail:"أدى النمو السريع إلى مساكن كثيفة وتحديات كبيرة للصحة العامة."}
+ ],
+ dailyLife:[
+ {en:"Factory labour",ar:"العمل في المصانع",detail:"Long hours, discipline, child labour and dangerous conditions became central issues in industrial reform.",arDetail:"أصبحت ساعات العمل الطويلة والانضباط وعمالة الأطفال والظروف الخطرة قضايا أساسية في الإصلاح الصناعي."},
+ {en:"Global supply chains",ar:"سلاسل الإمداد العالمية",detail:"Industrial cotton depended on global trade and colonial systems, including enslaved labour in earlier supply chains.",arDetail:"اعتمد القطن الصناعي على التجارة العالمية والأنظمة الاستعمارية، ومنها العمل المستعبد في سلاسل الإمداد السابقة."}
+ ],
+ sources:[{label:"Science and Industry Museum, Manchester",url:"https://www.scienceandindustrymuseum.org.uk/"},{label:"UNESCO · Derwent Valley Mills",url:"https://whc.unesco.org/en/list/1030/"},{label:"The National Archives · Industrial Revolution",url:"https://www.nationalarchives.gov.uk/education/resources/industrial-revolution/"}]
+}
+);
+
 export function getHistoricalRecord(id: string) {
  return historicalRecords.find((record) => record.id === id);
 }
