@@ -37,3 +37,16 @@
 
 .topic-nav-actions{display:flex;align-items:center;gap:22px}.topic-language{display:flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--line);color:var(--cyan);padding:9px 12px;font-size:10px;cursor:pointer}.topic-language:hover{background:#12304a}.topic-page[dir="rtl"] .topic-page-nav{direction:rtl}.topic-page[dir="rtl"] .topic-body{direction:rtl}.topic-page[dir="rtl"] .topic-page-footer{direction:rtl}.topic-page[dir="rtl"] .topic-facts{text-align:right}.topic-page[dir="rtl"] .topic-article-section .section-label{letter-spacing:0}.topic-page[dir="rtl"] .topic-article-section>p,.topic-page[dir="rtl"] .source-list>p{line-height:2.25}.topic-page[dir="rtl"] .topic-meta{direction:rtl}.topic-page[dir="rtl"] .fact-link{flex-direction:row-reverse}.topic-page[dir="rtl"] .source-list a{direction:rtl}
 @media(max-width:520px){.topic-nav-actions{gap:9px}.topic-language{padding:8px}.back-link{font-size:9px;gap:5px}.topic-page-footer>span{font-size:7px}}
+
+/* Additional celestial bodies in the dedicated museum exhibit */
+.mercury-body{left:calc(50% - 67px);top:calc(48% - 70px)}
+.mercury-body span{width:12px;height:12px;background:radial-gradient(circle at 35% 25%,#e8e1d2,#8e8b82 65%,#44434b);box-shadow:0 0 14px #b7c7d355}
+.venus-body{left:calc(50% + 62px);top:calc(48% - 105px)}
+.venus-body span{width:19px;height:19px;background:radial-gradient(circle at 35% 25%,#fff0b8,#c99b54 60%,#70523c);box-shadow:0 0 20px #e5c17a55}
+.moon-body{left:calc(50% + 143px);top:calc(48% - 25px)}
+.moon-body span{width:12px;height:12px;background:radial-gradient(circle at 35% 25%,#f5f6fa,#9aa8ba 58%,#46536a)}
+.celestial:focus-visible{outline:2px solid var(--cyan);outline-offset:6px}
+.museum-note a{display:inline-flex;align-items:center;gap:5px;color:var(--cyan);white-space:nowrap}
+.museum-page[dir="rtl"] .museum-note{direction:rtl}
+.museum-page[dir="rtl"] .museum-info{text-align:right}
+@media(max-width:500px){.mercury-body{left:calc(50% - 54px);top:calc(48% - 58px)}.venus-body{left:calc(50% + 47px);top:calc(48% - 82px)}.moon-body{left:calc(50% + 115px);top:calc(48% - 20px)}}
