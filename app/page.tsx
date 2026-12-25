@@ -6,7 +6,7 @@ import OrbitExplorer from "@/components/OrbitExplorer";
 
 const copy = {
   en: {
-    nav: ["Explore", "Timeline", "Museum", "Library", "About"], button: "Start exploring",
+    nav: ["Explore", "Timeline", "Museum", "World Atlas", "Library", "About"], button: "Start exploring",
     eyebrow: "A LIVING ENCYCLOPEDIA OF EVERYTHING",
     title: ["From the birth", "of the universe", "to the world", "we know."],
     intro: "Explore 13.8 billion years of cosmic history — from the first moments of space and time to life, civilizations, and the ideas shaping tomorrow.",
@@ -21,7 +21,7 @@ const copy = {
     footer: "A UNIVERSE OF STORIES. ONE PLACE TO EXPLORE."
   },
   ar: {
-    nav: ["استكشف", "الخط الزمني", "المتحف", "المكتبة", "عن الموسوعة"], button: "ابدأ الاستكشاف",
+    nav: ["استكشف", "الخط الزمني", "المتحف", "أطلس العالم", "المكتبة", "عن الموسوعة"], button: "ابدأ الاستكشاف",
     eyebrow: "موسوعة حية لكل شيء",
     title: ["من ولادة", "الكون", "إلى العالم", "الذي نعرفه."],
     intro: "استكشف 13.8 مليار سنة من تاريخ الكون، من اللحظات الأولى للزمان والمكان، إلى نشأة الحياة والحضارات والأفكار التي ترسم الغد.",
@@ -76,7 +76,7 @@ export default function Home() {
     <main dir={rtl ? "rtl" : "ltr"} className={rtl ? "rtl" : ""}>
       <nav className="nav">
         <a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a>
-        <div className={"nav-links " + (menuOpen ? "nav-links-open" : "")}>{t.nav.map((n, i) => <a key={n} href={["#explore", "/timeline", "/museum", "#library", "/about"][i]} onClick={() => setMenuOpen(false)}>{n}</a>)}</div>
+        <div className={"nav-links " + (menuOpen ? "nav-links-open" : "")}>{t.nav.map((n, i) => <a key={n} href={["#explore", "/timeline", "/museum", "/atlas", "#library", "/about"][i]} onClick={() => setMenuOpen(false)}>{n}</a>)}</div>
         <div className="nav-actions"><button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><Menu size={19}/></button><button className="lang" onClick={() => setLang(rtl ? "en" : "ar")}>{rtl ? "EN" : "عربي"} <ChevronDown size={13}/></button><a className="nav-cta" href="#explore">{t.button}<ArrowUpRight size={15}/></a></div>
       </nav>
 
