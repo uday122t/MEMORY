@@ -322,6 +322,192 @@ export const historicalRecords: HistoricalRecord[] = [
 }
 ];
 
+
+historicalRecords.push(
+{
+ id:"ur",name:"Ur",ar:"أور",region:"Asia · Southern Mesopotamia / Iraq",period:"5th millennium–1st millennium BCE",coordinates:"30.9625° N, 46.1031° E",
+ overview:"Ur was one of the major cities of ancient Sumer in southern Mesopotamia. Its archaeological record includes early urban levels, royal cemeteries, monumental temple architecture, residential quarters and extensive administrative evidence. The city’s fortunes changed as river courses, political centres and regional powers shifted.",
+ arOverview:"كانت أور من المدن الكبرى في سومر جنوب بلاد الرافدين. يكشف سجلها الأثري عن طبقات حضرية مبكرة ومقابر ملكية وعمارة معابد ضخمة وأحياء سكنية ووثائق إدارية واسعة. تغيرت أحوال المدينة مع تبدل مجاري الأنهار والمراكز السياسية والقوى الإقليمية.",
+ civilizations:[
+ {en:"Early Dynastic Sumer",ar:"سومر في عصر فجر السلالات",period:"c. 2900–2334 BCE",detail:"Ur was a powerful city-state with monumental temples, elite burials and long-distance exchange.",arDetail:"كانت أور مدينة-دولة قوية ذات معابد ضخمة ومقابر نخبوية وشبكات تبادل بعيدة."},
+ {en:"Ur III dynasty",ar:"سلالة أور الثالثة",period:"c. 2112–2004 BCE",detail:"The Third Dynasty of Ur built a centralized state with extensive administrative records and monumental building programmes.",arDetail:"أنشأت سلالة أور الثالثة دولة مركزية ذات سجلات إدارية واسعة ومشاريع بناء ضخمة."},
+ {en:"Isin-Larsa and later periods",ar:"عصر إيسن ولارسا والعصور اللاحقة",period:"2nd–1st millennia BCE",detail:"Ur retained religious importance even as political power moved among other Mesopotamian centres.",arDetail:"احتفظت أور بأهميتها الدينية رغم انتقال السلطة السياسية إلى مراكز أخرى في بلاد الرافدين."}
+ ],
+ chronology:[
+ {date:"c. 2600 BCE",en:"The Royal Cemetery of Ur is in use.",ar:"استخدام المقبرة الملكية في أور."},
+ {date:"c. 2100 BCE",en:"Ur-Nammu and successors build the great ziggurat and strengthen the state.",ar:"بناء الزقورة الكبرى وتعزيز الدولة في عهد أور نمو وخلفائه."},
+ {date:"c. 2004 BCE",en:"The Ur III state collapses after external pressure and internal strain.",ar:"انهيار دولة أور الثالثة بعد ضغوط خارجية وأزمات داخلية."},
+ {date:"6th century BCE",en:"Neo-Babylonian rulers restore and maintain the ziggurat precinct.",ar:"ترميم وصيانة حرم الزقورة في العهد البابلي الحديث."}
+ ],
+ conflicts:[
+ {name:"Elamite attack and fall of Ur III",ar:"الهجوم العيلامي وسقوط أور الثالثة",date:"c. 2004 BCE",detail:"An Elamite invasion contributed to the fall of the Ur III dynasty; the political collapse involved wider regional pressures.",arDetail:"أسهم غزو عيلامي في سقوط سلالة أور الثالثة ضمن ضغوط إقليمية أوسع."}
+ ],
+ heritage:[
+ {en:"Great Ziggurat of Ur",ar:"زقورة أور الكبرى",detail:"A monumental stepped temple platform dedicated to the moon god Nanna, restored in antiquity and modern times.",arDetail:"منصة معبدية مدرجة ضخمة خُصصت للإله القمر نانا، ورُممت في العصور القديمة والحديثة."},
+ {en:"Royal Cemetery",ar:"المقبرة الملكية",detail:"Elite burials reveal wealth, craft production, ritual practices and complex social hierarchy.",arDetail:"تكشف المدافن النخبوية عن الثروة والحرف والطقوس والتدرج الاجتماعي المعقد."},
+ {en:"Residential and administrative quarters",ar:"الأحياء السكنية والإدارية",detail:"Houses, tablets and workspaces illuminate household life and institutional organization.",arDetail:"توضح المنازل والألواح وأماكن العمل الحياة المنزلية والتنظيم المؤسسي."}
+ ],
+ dailyLife:[
+ {en:"Households and neighbourhoods",ar:"الأسر والأحياء",detail:"Excavated houses show courtyards, rooms, drains and varied domestic activities.",arDetail:"تكشف المنازل المنقبة عن أفنية وغرف ومصارف وأنشطة منزلية متنوعة."},
+ {en:"Writing and accounting",ar:"الكتابة والحساب",detail:"Cuneiform tablets record deliveries, labour, land, offerings and institutional transactions.",arDetail:"تسجل الألواح المسمارية التسليمات والعمل والأراضي والقرابين والمعاملات المؤسسية."}
+ ],
+ sources:[{label:"Penn Museum · Ur",url:"https://www.penn.museum/collections/"},{label:"British Museum · Mesopotamia",url:"https://www.britishmuseum.org/collection/galleries/mesopotamia"},{label:"UNESCO Tentative Lists",url:"https://whc.unesco.org/en/tentativelists/"}]
+},
+{
+ id:"thebes",name:"Ancient Thebes",ar:"طيبة القديمة",region:"Africa · Upper Egypt",period:"Old Kingdom to Roman period",coordinates:"25.7000° N, 32.6500° E",
+ overview:"Ancient Thebes, centred on modern Luxor, was one of Egypt’s great religious and political capitals. The east bank contained major temples associated with Amun, while the west bank held royal and elite cemeteries, mortuary temples and work settlements. The archaeological landscape records changing royal power, religious practice and funerary culture.",
+ arOverview:"كانت طيبة القديمة، ومركزها الأقصر الحديثة، إحدى أعظم العواصم الدينية والسياسية في مصر. ضم الضفة الشرقية معابد كبرى مرتبطة بآمون، بينما احتوت الضفة الغربية على مقابر ملكية ونخبوية ومعابد جنائزية ومستوطنات العمال. يوثق المشهد الأثري تغير السلطة الملكية والطقوس الدينية وثقافة الدفن.",
+ civilizations:[
+ {en:"New Kingdom Egypt",ar:"مصر في الدولة الحديثة",period:"c. 1550–1069 BCE",detail:"Thebes became a principal royal and religious centre during Egypt’s imperial age.",arDetail:"أصبحت طيبة مركزًا ملكيًا ودينيًا رئيسيًا خلال عصر الإمبراطورية المصرية."},
+ {en:"Third Intermediate and Late Periods",ar:"العصر الانتقالي الثالث والعصر المتأخر",period:"c. 1069–332 BCE",detail:"The city retained religious authority, especially through the priesthood of Amun.",arDetail:"احتفظت المدينة بسلطتها الدينية، خصوصًا عبر كهنوت آمون."},
+ {en:"Ptolemaic and Roman Egypt",ar:"مصر البطلمية والرومانية",period:"332 BCE–4th century CE",detail:"Temples continued to be used, decorated and adapted under Greek and Roman rule.",arDetail:"استمر استخدام المعابد وزخرفتها وتكييفها في ظل الحكم اليوناني والروماني."}
+ ],
+ chronology:[
+ {date:"c. 1550 BCE",en:"Thebes rises as a major capital after the expulsion of the Hyksos.",ar:"صعود طيبة عاصمة كبرى بعد طرد الهكسوس."},
+ {date:"15th–13th centuries BCE",en:"Karnak and Luxor temple complexes expand under successive pharaohs.",ar:"توسع مجمعا الكرنك والأقصر في عهد فراعنة متعاقبين."},
+ {date:"c. 1279–1213 BCE",en:"Ramesses II’s reign adds major monuments and inscriptions.",ar:"إضافة معالم ونقوش كبرى في عهد رمسيس الثاني."},
+ {date:"7th century BCE",en:"Assyrian campaigns affect Thebes and its political environment.",ar:"تؤثر الحملات الآشورية في طيبة ومحيطها السياسي."},
+ {date:"1979",en:"Ancient Thebes with its Necropolis is inscribed by UNESCO.",ar:"إدراج طيبة القديمة ومقبرتها على قائمة اليونسكو."}
+ ],
+ conflicts:[
+ {name:"Hyksos expulsion and reunification",ar:"طرد الهكسوس وإعادة توحيد مصر",date:"c. 16th century BCE",detail:"The Theban dynasty defeated the Hyksos rulers in northern Egypt, enabling the formation of the New Kingdom.",arDetail:"هزمت الأسرة الطيبية حكام الهكسوس في شمال مصر، مما مهّد لقيام الدولة الحديثة."},
+ {name:"Assyrian sack of Thebes",ar:"نهب طيبة على يد الآشوريين",date:"663 BCE",detail:"Ashurbanipal’s campaign captured and plundered Thebes, demonstrating the reach of Assyrian power into Egypt.",arDetail:"استولت حملة آشور بانيبال على طيبة ونهبتها، وأظهرت امتداد القوة الآشورية إلى مصر."}
+ ],
+ heritage:[
+ {en:"Karnak Temple",ar:"معبد الكرنك",detail:"A vast religious complex expanded over many centuries by pharaohs and priests.",arDetail:"مجمع ديني واسع وسّعه فراعنة وكهنة على مدى قرون."},
+ {en:"Valley of the Kings",ar:"وادي الملوك",detail:"A royal burial landscape containing richly decorated tombs of New Kingdom rulers.",arDetail:"منطقة دفن ملكية تضم مقابر مزخرفة لحكام الدولة الحديثة."},
+ {en:"Mortuary temples",ar:"المعابد الجنائزية",detail:"Temples such as Hatshepsut’s at Deir el-Bahari linked royal memory, ritual and landscape.",arDetail:"ربطت معابد مثل معبد حتشبسوت في الدير البحري الذاكرة الملكية والطقوس والمشهد الطبيعي."}
+ ],
+ dailyLife:[
+ {en:"Temple economies",ar:"اقتصاد المعابد",detail:"Large temple estates managed land, workers, offerings, storage and redistribution.",arDetail:"أدارت أملاك المعابد الواسعة الأراضي والعمال والقرابين والتخزين وإعادة التوزيع."},
+ {en:"The workmen of Deir el-Medina",ar:"عمال دير المدينة",detail:"Documents from the workmen’s village preserve unusually detailed evidence for wages, families, disputes and literacy.",arDetail:"تحفظ وثائق قرية العمال أدلة تفصيلية نادرة عن الأجور والأسر والنزاعات والكتابة."}
+ ],
+ sources:[{label:"UNESCO · Ancient Thebes",url:"https://whc.unesco.org/en/list/87/"},{label:"Theban Mapping Project",url:"https://thebanmappingproject.com/"},{label:"The Metropolitan Museum of Art · Egypt",url:"https://www.metmuseum.org/toah/hd/egyp/hd_egyp.htm"}]
+},
+{
+ id:"persepolis",name:"Persepolis",ar:"برسبوليس",region:"Asia · Iran",period:"Achaemenid Empire, 6th–4th centuries BCE",coordinates:"29.9352° N, 52.8916° E",
+ overview:"Persepolis was a ceremonial and administrative centre of the Achaemenid Persian Empire. Its terraces, palaces, audience halls, reliefs and inscriptions projected imperial authority while also revealing the empire’s multiethnic character. It was one component of a wider network of royal capitals and roads.",
+ arOverview:"كانت برسبوليس مركزًا احتفاليًا وإداريًا للإمبراطورية الفارسية الأخمينية. جسّدت مصاطبها وقصورها وقاعات الاستقبال ونقوشها سلطة الإمبراطورية، وكشفت في الوقت نفسه عن طابعها متعدد الشعوب. وكانت جزءًا من شبكة أوسع من العواصم والطرق الملكية.",
+ civilizations:[
+ {en:"Achaemenid Persian Empire",ar:"الإمبراطورية الفارسية الأخمينية",period:"c. 550–330 BCE",detail:"Cyrus, Darius and their successors built a large imperial system connecting regions from the Aegean to Central and South Asia.",arDetail:"أنشأ كورش وداريوس وخلفاؤهما نظامًا إمبراطوريًا واسعًا ربط مناطق من بحر إيجه بوسط وجنوب آسيا."},
+ {en:"Hellenistic and later Iranian periods",ar:"العصر الهلنستي والعصور الإيرانية اللاحقة",period:"After 330 BCE",detail:"The site remained a landmark in Iranian historical memory even after the end of Achaemenid rule.",arDetail:"بقي الموقع معلمًا في الذاكرة التاريخية الإيرانية بعد نهاية الحكم الأخميني."}
+ ],
+ chronology:[
+ {date:"c. 518 BCE",en:"Darius I begins the construction of the Persepolis terrace.",ar:"بدء داريوس الأول إنشاء مصطبة برسبوليس."},
+ {date:"5th century BCE",en:"Successive kings add palaces, halls, stairways and relief programmes.",ar:"إضافة قصور وقاعات وسلالم ونقوش في عهد ملوك متعاقبين."},
+ {date:"330 BCE",en:"Alexander’s forces capture and burn Persepolis.",ar:"استولت قوات الإسكندر على برسبوليس وأحرقتها."},
+ {date:"1979",en:"Persepolis is inscribed on the UNESCO World Heritage List.",ar:"إدراج برسبوليس على قائمة التراث العالمي."}
+ ],
+ conflicts:[
+ {name:"Conquest by Alexander",ar:"فتح الإسكندر",date:"330 BCE",detail:"Macedonian forces captured Persepolis during the conquest of the Achaemenid Empire. The burning of the palace complex is described differently in ancient sources and remains debated in its circumstances.",arDetail:"استولت القوات المقدونية على برسبوليس خلال فتح الإمبراطورية الأخمينية. تختلف المصادر القديمة في وصف إحراق القصور وظروفه، وما زالت تفاصيله محل نقاش."}
+ ],
+ heritage:[
+ {en:"Apadana",ar:"الأبادانا",detail:"A monumental audience hall with reliefs showing delegations from across the empire.",arDetail:"قاعة استقبال ضخمة تحمل نقوشًا تمثل وفودًا من أنحاء الإمبراطورية."},
+ {en:"Gate of All Nations",ar:"بوابة جميع الأمم",detail:"A ceremonial entrance expressing the empire’s universal and multiethnic claims.",arDetail:"مدخل احتفالي يعبر عن ادعاء الإمبراطورية الشمول والتعدد بين الشعوب."},
+ {en:"Royal tombs and inscriptions",ar:"المقابر الملكية والنقوش",detail:"Inscriptions and nearby royal tombs preserve dynastic memory and imperial ideology.",arDetail:"تحفظ النقوش والمقابر الملكية القريبة الذاكرة السلالية والفكر الإمبراطوري."}
+ ],
+ dailyLife:[
+ {en:"Imperial administration",ar:"الإدارة الإمبراطورية",detail:"Persepolis tablets record workers, rations, travel and institutional administration.",arDetail:"تسجل ألواح برسبوليس العمال والحصص الغذائية والتنقل والإدارة المؤسسية."},
+ {en:"Craft and representation",ar:"الحرف والتمثيل",detail:"Stone carving, metalwork and court ceremony brought together specialists from many imperial regions.",arDetail:"جمعت النقوش الحجرية والأعمال المعدنية والاحتفالات الملكية حرفيين من مناطق إمبراطورية متعددة."}
+ ],
+ sources:[{label:"UNESCO · Persepolis",url:"https://whc.unesco.org/en/list/114/"},{label:"Persepolis Fortification Archive Project",url:"https://oi.uchicago.edu/research/projects/persepolis-fortification-archive"},{label:"The British Museum · Ancient Iran",url:"https://www.britishmuseum.org/collection/galleries/iran"}]
+},
+{
+ id:"palmyra",name:"Palmyra",ar:"تدمر",region:"Asia · Syria",period:"Hellenistic to early Islamic periods",coordinates:"34.5539° N, 38.2671° E",
+ overview:"Palmyra was an oasis city whose wealth and strategic position connected the Roman world with Mesopotamia, Arabia and routes farther east. Its monumental colonnades, temples, tombs and bilingual inscriptions reveal a society shaped by local traditions and international exchange. Queen Zenobia’s revolt made the city central to a major third-century imperial crisis.",
+ arOverview:"كانت تدمر مدينة واحة ربط موقعها وثروتها العالم الروماني ببلاد الرافدين والجزيرة العربية وطرق الشرق البعيد. تكشف شوارعها المعمدة ومعابدها ومقابرها ونقوشها ثنائية اللغة عن مجتمع جمع التقاليد المحلية والتبادل الدولي. جعل تمرد الملكة زنوبيا المدينة محور أزمة إمبراطورية كبرى في القرن الثالث.",
+ civilizations:[
+ {en:"Aramaean and local communities",ar:"المجتمعات الآرامية والمحلية",period:"1st millennium BCE",detail:"The oasis supported settlement and regional exchange before Palmyra’s prominence in Roman records.",arDetail:"دعمت الواحة الاستيطان والتبادل الإقليمي قبل بروز تدمر في السجلات الرومانية."},
+ {en:"Palmyrene city and Roman Empire",ar:"تدمر والإمبراطورية الرومانية",period:"1st–3rd centuries CE",detail:"Palmyra combined local institutions and languages with Roman imperial connections and caravan commerce.",arDetail:"جمعت تدمر المؤسسات واللغات المحلية بالروابط الإمبراطورية الرومانية وتجارة القوافل."},
+ {en:"Late Roman and early Islamic periods",ar:"العصور الرومانية المتأخرة والإسلامية المبكرة",period:"4th–8th centuries CE",detail:"The city’s military and economic roles changed, while monuments were reused and adapted.",arDetail:"تغير الدور العسكري والاقتصادي للمدينة، وأعيد استخدام بعض المعالم وتكييفها."}
+ ],
+ chronology:[
+ {date:"1st century CE",en:"Palmyra flourishes as a caravan and oasis city.",ar:"ازدهار تدمر مدينة قوافل وواحة."},
+ {date:"129 CE",en:"Hadrian visits Palmyra, which receives special civic status.",ar:"زيارة هادريان لتدمر وحصولها على مكانة مدنية مميزة."},
+ {date:"267–272 CE",en:"Zenobia and the Palmyrene regime challenge Roman authority.",ar:"تحدي زنوبيا والحكم التدْمري للسلطة الرومانية."},
+ {date:"273 CE",en:"Aurelian defeats the Palmyrene forces and reasserts Roman control.",ar:"هزيمة أورليان للقوات التدمرية وإعادة السيطرة الرومانية."},
+ {date:"2015–2017",en:"Armed conflict causes severe damage to several monuments.",ar:"تسبب الصراع المسلح بأضرار جسيمة لعدد من المعالم."}
+ ],
+ conflicts:[
+ {name:"Zenobia’s revolt",ar:"تمرد زنوبيا",date:"267–272 CE",detail:"The Palmyrene regime expanded into Roman territories during a period of imperial fragmentation before Aurelian defeated it.",arDetail:"توسع الحكم التدْمري في أراضٍ رومانية خلال فترة تفكك إمبراطوري قبل أن يهزمه أورليان."},
+ {name:"Modern destruction",ar:"التدمير الحديث",date:"2015–2017",detail:"The site suffered deliberate destruction and combat damage. Conservation and documentation continue amid difficult conditions.",arDetail:"تعرض الموقع لتدمير متعمد وأضرار قتالية، وتستمر أعمال التوثيق والحماية في ظروف صعبة."}
+ ],
+ heritage:[
+ {en:"Colonnaded street",ar:"الشارع المعمد",detail:"A monumental urban axis linking major civic and religious spaces.",arDetail:"محور عمراني ضخم يربط المساحات المدنية والدينية الرئيسية."},
+ {en:"Temple of Bel",ar:"معبد بل",detail:"A major sanctuary reflecting the city’s religious traditions and architectural synthesis.",arDetail:"مزار رئيسي يعكس التقاليد الدينية للمدينة والتمازج المعماري."},
+ {en:"Tower tombs and funerary art",ar:"المقابر البرجية والفن الجنائزي",detail:"Family tombs and portraits reveal social status, dress and local identity.",arDetail:"تكشف المقابر العائلية والتماثيل عن المكانة الاجتماعية والملابس والهوية المحلية."}
+ ],
+ dailyLife:[
+ {en:"Caravan trade",ar:"تجارة القوافل",detail:"Merchants connected Palmyra with the Euphrates, Persian Gulf, Arabia and Mediterranean markets.",arDetail:"ربط التجار تدمر بالفرات والخليج العربي والجزيرة العربية وأسواق المتوسط."},
+ {en:"Languages and identity",ar:"اللغات والهوية",detail:"Aramaic and Greek inscriptions reveal a multilingual civic culture within the Roman sphere.",arDetail:"تكشف النقوش الآرامية واليونانية عن ثقافة مدنية متعددة اللغات داخل المجال الروماني."}
+ ],
+ sources:[{label:"UNESCO · Site of Palmyra",url:"https://whc.unesco.org/en/list/23/"},{label:"The Palmyra Project",url:"https://www.palmyra.com/"},{label:"The Metropolitan Museum of Art · Palmyra",url:"https://www.metmuseum.org/toah/hd/palm/hd_palm.htm"}]
+},
+{
+ id:"byzantium",name:"Constantinople / Istanbul",ar:"القسطنطينية / إسطنبول",region:"Europe & Asia · Türkiye",period:"330 CE to present",coordinates:"41.0082° N, 28.9784° E",
+ overview:"Constantinople was founded as a new imperial capital by Constantine in 330 CE at the meeting point of Europe and Asia. It became the centre of the Eastern Roman, or Byzantine, Empire, then the Ottoman imperial capital after 1453, and is modern Istanbul. Its walls, churches, palaces, mosques, markets and waterways record successive imperial systems and communities.",
+ arOverview:"أسس قسطنطين القسطنطينية عاصمة إمبراطورية جديدة سنة 330م عند ملتقى أوروبا وآسيا. أصبحت مركز الإمبراطورية الرومانية الشرقية أو البيزنطية، ثم عاصمة الدولة العثمانية بعد 1453، وهي إسطنبول اليوم. تسجل أسوارها وكنائسها وقصورها ومساجدها وأسواقها وممراتها المائية تعاقب إمبراطوريات ومجتمعات متعددة.",
+ civilizations:[
+ {en:"Eastern Roman / Byzantine Empire",ar:"الإمبراطورية الرومانية الشرقية / البيزنطية",period:"330–1453 CE",detail:"The city was a political, Christian, commercial and artistic centre for more than a millennium.",arDetail:"كانت المدينة مركزًا سياسيًا ومسيحيًا وتجاريًا وفنيًا لأكثر من ألف عام."},
+ {en:"Ottoman Empire",ar:"الإمبراطورية العثمانية",period:"1453–1922",detail:"The Ottomans transformed the city into a multiethnic imperial capital with major mosques, markets and institutions.",arDetail:"حوّل العثمانيون المدينة إلى عاصمة إمبراطورية متعددة الشعوب، وأقاموا مساجد وأسواقًا ومؤسسات كبرى."},
+ {en:"Republic of Türkiye",ar:"الجمهورية التركية",period:"1923–present",detail:"Istanbul remains a major cultural and economic metropolis, though Ankara became the national capital.",arDetail:"ظلت إسطنبول مدينة كبرى ثقافيًا واقتصاديًا، رغم أن أنقرة أصبحت عاصمة الدولة."}
+ ],
+ chronology:[
+ {date:"330 CE",en:"Constantinople is inaugurated as Constantine’s new imperial capital.",ar:"تدشين القسطنطينية عاصمة إمبراطورية جديدة لقسطنطين."},
+ {date:"537 CE",en:"Hagia Sophia is inaugurated under Justinian.",ar:"افتتاح آيا صوفيا في عهد جستنيان."},
+ {date:"1204",en:"The Fourth Crusade captures and sacks Constantinople.",ar:"استيلاء الحملة الصليبية الرابعة على القسطنطينية ونهبها."},
+ {date:"1453",en:"Mehmed II captures Constantinople, ending Byzantine imperial rule.",ar:"فتح محمد الثاني القسطنطينية ونهاية الحكم الإمبراطوري البيزنطي."},
+ {date:"1930",en:"The international use of the name Istanbul is formalized in modern postal practice.",ar:"ترسيخ استخدام اسم إسطنبول في المراسلات الدولية الحديثة."}
+ ],
+ conflicts:[
+ {name:"Siege of 626",ar:"حصار سنة 626",date:"626 CE",detail:"Avar and Persian forces threatened the city while its defences and naval position helped it withstand the siege.",arDetail:"هددت قوات الآفار والفرس المدينة، وساعدتها تحصيناتها وموقعها البحري على الصمود."},
+ {name:"Fourth Crusade",ar:"الحملة الصليبية الرابعة",date:"1204",detail:"Crusader forces captured and extensively plundered the Christian imperial capital, causing lasting political and cultural damage.",arDetail:"استولت قوات الحملة الصليبية على العاصمة المسيحية ونهبتها على نطاق واسع، محدثة أضرارًا سياسية وثقافية طويلة الأثر."},
+ {name:"Ottoman conquest",ar:"الفتح العثماني",date:"1453",detail:"The Ottoman conquest ended the Byzantine Empire and established a new imperial order centred on the city.",arDetail:"أنهى الفتح العثماني الإمبراطورية البيزنطية وأقام نظامًا إمبراطوريًا جديدًا مركزه المدينة."}
+ ],
+ heritage:[
+ {en:"Hagia Sophia",ar:"آيا صوفيا",detail:"A major architectural monument that served as a church, mosque, museum and again a mosque.",arDetail:"معلم معماري كبير استخدم كنيسة ثم مسجدًا فمتحفًا ثم عاد مسجدًا."},
+ {en:"Theodosian Walls",ar:"أسوار ثيودوسيوس",detail:"A vast defensive system that protected the city for centuries.",arDetail:"نظام دفاعي واسع حمى المدينة قرونًا طويلة."},
+ {en:"Topkapi Palace and Ottoman complexes",ar:"قصر طوب قابي والمجمعات العثمانية",detail:"Palaces, mosques, bazaars and public buildings express the Ottoman imperial city.",arDetail:"تعبر القصور والمساجد والأسواق والمباني العامة عن المدينة الإمبراطورية العثمانية."}
+ ],
+ dailyLife:[
+ {en:"Port and trade",ar:"الميناء والتجارة",detail:"The Bosporus and Golden Horn connected Black Sea, Mediterranean and inland trade routes.",arDetail:"ربط البوسفور والقرن الذهبي طرق التجارة بين البحر الأسود والمتوسط والداخل."},
+ {en:"Neighbourhoods and communities",ar:"الأحياء والمجتمعات",detail:"Greek, Armenian, Jewish, Turkish and other communities shaped the city’s languages, crafts, food and institutions.",arDetail:"أسهمت المجتمعات اليونانية والأرمنية واليهودية والتركية وغيرها في لغات المدينة وحرفها وطعامها ومؤسساتها."}
+ ],
+ sources:[{label:"UNESCO · Historic Areas of Istanbul",url:"https://whc.unesco.org/en/list/356/"},{label:"The Byzantine Legacy",url:"https://www.doaks.org/"},{label:"Istanbul Archaeological Museums",url:"https://muze.gov.tr/"}]
+},
+{
+ id:"cordoba",name:"Córdoba",ar:"قرطبة",region:"Europe · al-Andalus / Spain",period:"Roman to modern periods",coordinates:"37.8882° N, 4.7794° W",
+ overview:"Córdoba developed from a Roman settlement into a major capital of al-Andalus under the Umayyads. Its Great Mosque, urban fabric, libraries, workshops and irrigation systems reflect a long history of Roman, Visigothic, Islamic, Jewish and Christian communities. Its political role changed after the Christian conquest in 1236.",
+ arOverview:"تطورت قرطبة من مستوطنة رومانية إلى عاصمة كبرى للأندلس في عهد الأمويين. يعكس جامعها الكبير ونسيجها العمراني ومكتباتها وورشها وأنظمة الري تاريخًا طويلًا من المجتمعات الرومانية والقوطية والإسلامية واليهودية والمسيحية. تغير دورها السياسي بعد دخولها تحت الحكم القشتالي سنة 1236.",
+ civilizations:[
+ {en:"Roman Corduba",ar:"قرطبة الرومانية",period:"2nd century BCE–5th century CE",detail:"The city was an important Roman provincial centre with civic institutions and infrastructure.",arDetail:"كانت المدينة مركزًا إقليميًا رومانيًا مهمًا ذا مؤسسات مدنية وبنية تحتية."},
+ {en:"Umayyad al-Andalus",ar:"الأندلس الأموية",period:"756–1031 CE",detail:"Córdoba became the capital of an emirate and later caliphate, attracting scholars, artisans and merchants.",arDetail:"أصبحت قرطبة عاصمة إمارة ثم خلافة، وجذبت العلماء والحرفيين والتجار."},
+ {en:"Taifa, Almoravid and Almohad periods",ar:"عصر الطوائف والمرابطين والموحدين",period:"11th–13th centuries",detail:"Political fragmentation and North African dynasties reshaped the city’s regional role.",arDetail:"أعاد التفكك السياسي والسلالات القادمة من شمال أفريقيا تشكيل دور المدينة الإقليمي."}
+ ],
+ chronology:[
+ {date:"169 BCE (traditional)",en:"Roman foundation era of Corduba.",ar:"العصر التقليدي لتأسيس قرطبة الرومانية."},
+ {date:"756 CE",en:"Abd al-Rahman I establishes Umayyad rule in al-Andalus.",ar:"تأسيس عبد الرحمن الداخل الحكم الأموي في الأندلس."},
+ {date:"929 CE",en:"Abd al-Rahman III proclaims the Caliphate of Córdoba.",ar:"إعلان عبد الرحمن الناصر خلافة قرطبة."},
+ {date:"10th century",en:"The city reaches a major period of political and cultural influence.",ar:"بلوغ المدينة مرحلة كبرى من النفوذ السياسي والثقافي."},
+ {date:"1236",en:"Ferdinand III captures Córdoba for the Crown of Castile.",ar:"استيلاء فرديناند الثالث على قرطبة لصالح تاج قشتالة."}
+ ],
+ conflicts:[
+ {name:"Fitna of al-Andalus",ar:"فتنة الأندلس",date:"1009–1031",detail:"Civil war and political fragmentation ended the Caliphate of Córdoba and led to the taifa period.",arDetail:"أنهت الحرب الأهلية والتفكك السياسي خلافة قرطبة وأديا إلى عصر ملوك الطوائف."},
+ {name:"Castilian conquest",ar:"الفتح القشتالي",date:"1236",detail:"The conquest incorporated Córdoba into the Crown of Castile and transformed religious, legal and urban institutions.",arDetail:"أدخل الفتح قرطبة ضمن تاج قشتالة وغيّر المؤسسات الدينية والقانونية والعمرانية."}
+ ],
+ heritage:[
+ {en:"Great Mosque of Córdoba",ar:"جامع قرطبة الكبير",detail:"A major mosque expanded by successive rulers and later converted into a cathedral complex.",arDetail:"مسجد كبير وسّعه حكام متعاقبون ثم تحول إلى مجمع كاتدرائي."},
+ {en:"Medina Azahara",ar:"مدينة الزهراء",detail:"The palatial city built by Abd al-Rahman III outside Córdoba, now an important archaeological site.",arDetail:"مدينة القصور التي بناها عبد الرحمن الناصر خارج قرطبة، وهي اليوم موقع أثري مهم."},
+ {en:"Historic centre and Roman bridge",ar:"المركز التاريخي والجسر الروماني",detail:"The historic fabric preserves Roman, Islamic, medieval Christian and later layers.",arDetail:"يحفظ النسيج التاريخي طبقات رومانية وإسلامية ومسيحية وسيطة ولاحقة."}
+ ],
+ dailyLife:[
+ {en:"Scholarship and translation",ar:"العلم والترجمة",detail:"Córdoba supported scholarly activity in medicine, astronomy, law, philosophy and literature.",arDetail:"دعمت قرطبة النشاط العلمي في الطب والفلك والفقه والفلسفة والأدب."},
+ {en:"Crafts and agriculture",ar:"الحرف والزراعة",detail:"Textiles, metalwork, leather, gardens and irrigation connected urban production with the fertile Guadalquivir valley.",arDetail:"ربطت المنسوجات والمعادن والجلود والحدائق والري الإنتاج الحضري بوادي الوادي الكبير الخصيب."}
+ ],
+ sources:[{label:"UNESCO · Historic Centre of Córdoba",url:"https://whc.unesco.org/en/list/313/"},{label:"UNESCO · Medina Azahara",url:"https://whc.unesco.org/en/list/1560/"},{label:"Museo Arqueológico de Córdoba",url:"https://www.juntadeandalucia.es/cultura/"}]
+}
+);
+
 export function getHistoricalRecord(id: string) {
  return historicalRecords.find((record) => record.id === id);
 }
