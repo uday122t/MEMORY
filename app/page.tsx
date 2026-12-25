@@ -67,7 +67,6 @@ export default function Home() {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState("all");
   const [menuOpen, setMenuOpen] = useState(false);
-  useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = lang === "ar" ? "rtl" : "ltr"; }, [lang]);
   const t = copy[lang];
   const rtl = lang === "ar";
   useEffect(() => { document.documentElement.lang = lang; document.documentElement.dir = rtl ? "rtl" : "ltr"; }, [lang, rtl]);
@@ -76,7 +75,7 @@ export default function Home() {
     <main dir={rtl ? "rtl" : "ltr"} className={rtl ? "rtl" : ""}>
       <nav className="nav">
         <a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a>
-        <div className="nav-links">{t.nav.map((n, i) => <a key={n} href={["#explore", "#timeline", "/museum", "#library", "#about"][i]}>{n}</a>)}</div>
+        <div className={"nav-links " + (menuOpen ? "nav-links-open" : "")}>{t.nav.map((n, i) => <a key={n} href={["#explore", "#timeline", "#museum", "#library", "#about"][i]} onClick={() => setMenuOpen(false)}>{n}</a>)}</div>
         <div className="nav-actions"><button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><Menu size={19}/></button><button className="lang" onClick={() => setLang(rtl ? "en" : "ar")}>{rtl ? "EN" : "عربي"} <ChevronDown size={13}/></button><a className="nav-cta" href="#explore">{t.button}<ArrowUpRight size={15}/></a></div>
       </nav>
 
@@ -106,7 +105,7 @@ export default function Home() {
       <section className="timeline-section" id="timeline">
         <div className="section-label">02 / {rtl ? "رحلة عبر الزمن" : "A JOURNEY THROUGH TIME"}</div>
         <div className="section-heading"><div><h2>{t.timeline}</h2><p>{t.timelineSub}</p></div><Clock3 size={28}/></div>
-        <div className="timeline">{milestones.map((m, i) => <article className="milestone" key={m.date}><div className="milestone-date">{rtl ? m.arDate : m.date}</div><div className="milestone-dot">{String(i + 1).padStart(2, "0")}</div><div className="milestone-copy"><h3>{rtl ? m.ar : m.en}</h3><p>{rtl ? m.arText : m.text}</p></div></a>)}</div>
+        <div className="timeline">{milestones.map((m, i) => <article className="milestone" key={m.date}><div className="milestone-date">{rtl ? m.arDate : m.date}</div><div className="milestone-dot">{String(i + 1).padStart(2, "0")}</div><div className="milestone-copy"><h3>{rtl ? m.ar : m.en}</h3><p>{rtl ? m.arText : m.text}</p></div></article>)}</div>
       </section>
 
       <OrbitExplorer lang={lang}/>
