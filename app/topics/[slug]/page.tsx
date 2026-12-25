@@ -88,5 +88,18 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
   const { slug } = await params;
   const chapter = chapters[slug as keyof typeof chapters];
   if (!chapter) notFound();
-  return <TopicExperience slug={slug} chapter={chapter}/>;
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": chapter.title,
+    "description": chapter.subtitle,
+    "inLanguage": ["en", "ar"],
+    "isPartOf": { "@type": "WebSite", "name": "MEMORY — The Living Archive" },
+    "about": chapter.title,
+    "citation": chapter.sources.map(([name, url]) => ({ "@type": "CreativeWork", "name": name, "url": url }))
+  };
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}/>
+    <TopicExperience slug={slug} chapter={chapter}/>
+  </>;
 }
