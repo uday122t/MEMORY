@@ -158,27 +158,21 @@ export default function HistoricalAtlas3D(){
   objects.current.clear();
   places.forEach(place=>{
    const pin=new THREE.Mesh(
-    new THREE.SphereGeometry(.075,16,16),
-    new THREE.MeshStandardMaterial({color:place.id===selected?"#fff0a6":"#73e7ff",emissive:"#167ca0",emissiveIntensity:1.15,roughness:.35,metalness:.05})
+    new THREE.SphereGeometry(.038,12,12),
+    new THREE.MeshStandardMaterial({color:place.id===selected?"#fff0a6":"#73e7ff",emissive:"#167ca0",emissiveIntensity:.45,roughness:.35,metalness:.05})
    );
-   const sameCountry=places.filter(item=>item.country===place.country); const pinIndex=sameCountry.findIndex(item=>item.id===place.id); const spreadRadius=sameCountry.length>1?0.42:0; const spreadAngle=pinIndex*2.399; const visualLat=place.lat+Math.cos(spreadAngle)*spreadRadius*Math.sqrt(pinIndex); const visualLon=place.lon+Math.sin(spreadAngle)*spreadRadius*Math.sqrt(pinIndex); pin.position.copy(xyz(visualLat,visualLon,5.19));
+   // Keep every marker anchored to its real geographic coordinates.
+   pin.position.copy(xyz(place.lat,place.lon,5.075));
    pin.userData.country=place.country;
    pin.userData.id=place.id;
    pinGroup.add(pin);
    objects.current.set(place.id,pin);
    const halo=new THREE.Mesh(
-    new THREE.SphereGeometry(.15,14,14),
-    new THREE.MeshBasicMaterial({color:"#55dfff",transparent:true,opacity:.24,depthWrite:false})
+    new THREE.SphereGeometry(.085,12,12),
+    new THREE.MeshBasicMaterial({color:"#55dfff",transparent:true,opacity:.10,depthWrite:false})
    );
    halo.position.copy(pin.position);
    pinGroup.add(halo);
-   const stem=new THREE.Mesh(
-    new THREE.CylinderGeometry(.012,.012,.24,6),
-    new THREE.MeshBasicMaterial({color:"#70dfff",transparent:true,opacity:.9})
-   );
-   stem.position.copy(xyz(place.lat,place.lon,5.035));
-   stem.lookAt(0,0,0);
-   pinGroup.add(stem);
   });
 
   const raycaster=new THREE.Raycaster();
@@ -228,7 +222,7 @@ export default function HistoricalAtlas3D(){
    if(firstPlace)setSelected(firstPlace.id);
    const focusLat=Number(props.LABEL_Y??latitude);
    const focusLon=Number(props.LABEL_X??longitude);
-   camera.position.copy(xyz(focusLat,focusLon,9.2));
+   camera.position.copy(xyz(focusLat,focusLon,7.2));
    camera.lookAt(0,0,0);
    controls.update();
   };
@@ -272,7 +266,7 @@ export default function HistoricalAtlas3D(){
    objects.current.clear();
   };
  },[]);
- useEffect(()=>{objects.current.forEach((m,id)=>{const activeCountry=country==="all"||m.userData.country===country;m.visible=activeCountry;(m.material as THREE.MeshStandardMaterial).color.set(id===selected?"#fff0a6":"#73e7ff");m.scale.setScalar(country==="all"?1:(id===selected?3.1:2.45));});},[selected,country]);
+ useEffect(()=>{objects.current.forEach((m,id)=>{const activeCountry=country==="all"||m.userData.country===country;m.visible=activeCountry;(m.material as THREE.MeshStandardMaterial).color.set(id===selected?"#fff0a6":"#73e7ff");m.scale.setScalar(country==="all"?1:(id===selected?2.0:1.45));});},[selected,country]);
  useEffect(()=>{const allowed=new Set(mapVisible.map(p=>p.id));objects.current.forEach((m,id)=>{m.visible=allowed.has(id)&&(country==="all"||m.userData.country===country);});},[mapVisible,country]);
  const label=(en:string,arText:string)=>ar?arText:en;
  return <main className="historical-atlas" dir={ar?"rtl":"ltr"}>
