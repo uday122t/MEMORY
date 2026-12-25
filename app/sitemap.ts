@@ -4,6 +4,7 @@ const routes = [
   "",
   "/about",
   "/museum",
+  "/atlas",
   "/timeline",
   "/editorial-standards",
   "/privacy",
