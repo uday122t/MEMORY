@@ -76,6 +76,7 @@ function xyz(lat:number,lon:number,r=5.04){const p=THREE.MathUtils.degToRad(90-l
 export default function HistoricalAtlas3D(){
  const host=useRef<HTMLDivElement>(null); const objects=useRef(new Map<string,THREE.Mesh>()); const [selected,setSelected]=useState("giza"); const [era,setEra]=useState("all"); const [country,setCountry]=useState("all"); const [countryLabel,setCountryLabel]=useState(""); const [query,setQuery]=useState(""); const [ar,setAr]=useState(true);
  const visible=useMemo(()=>places.filter(p=>(country==="all"||(countryByPlace[p.id]??"")===country)&&(era==="all"||p.era===era)&&((p.name+" "+p.ar+" "+p.region+" "+p.category).toLowerCase().includes(query.toLowerCase()))),[era,query,country]);
+ const mapVisible=useMemo(()=>country==="all"?[]:visible,[country,visible]);
  const current=places.find(p=>p.id===selected)??places[0];
  const hasFullRecord=Boolean(getHistoricalRecord(current.id));
  useEffect(()=>{
@@ -202,7 +203,7 @@ export default function HistoricalAtlas3D(){
   objects.current.clear();
   places.forEach(place=>{
    const pin=new THREE.Mesh(
-    new THREE.SphereGeometry(.105,12,12),
+    new THREE.SphereGeometry(.19,16,16),
     new THREE.MeshBasicMaterial({color:place.id===selected?"#fff0a6":"#73e7ff"})
    );
    pin.position.copy(xyz(place.lat,place.lon));
@@ -228,7 +229,7 @@ export default function HistoricalAtlas3D(){
    if(!pointerStart)return;
    const moved=Math.hypot(event.clientX-pointerStart.x,event.clientY-pointerStart.y);
    pointerStart=null;
-   if(moved>8||!countryFeatures.length)return;
+   if(moved>8)return;
    const rect=renderer.domElement.getBoundingClientRect();
    pointer.set(
     ((event.clientX-rect.left)/rect.width)*2-1,
@@ -240,6 +241,7 @@ export default function HistoricalAtlas3D(){
     setSelected(String(pinHit.object.userData.id));
     return;
    }
+   if(!countryFeatures.length)return;
    const earthHit=raycaster.intersectObject(globe,false)[0];
    if(!earthHit)return;
    const localPoint=globe.worldToLocal(earthHit.point.clone()).normalize();
@@ -307,14 +309,14 @@ export default function HistoricalAtlas3D(){
   };
  },[]);
  useEffect(()=>{objects.current.forEach((m,id)=>{(m.material as THREE.MeshBasicMaterial).color.set(id===selected?"#fff0a6":"#73e7ff");m.scale.setScalar(id===selected?1.8:1);});},[selected]);
- useEffect(()=>{const allowed=new Set(visible.map(p=>p.id));objects.current.forEach((m,id)=>{m.visible=allowed.has(id);});},[visible]);
+ useEffect(()=>{const allowed=new Set(mapVisible.map(p=>p.id));objects.current.forEach((m,id)=>{m.visible=allowed.has(id);});},[mapVisible]);
  const label=(en:string,arText:string)=>ar?arText:en;
  return <main className="historical-atlas" dir={ar?"rtl":"ltr"}>
  <header className="atlas-nav"><Link href="/" className="atlas-brand"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></Link><div><button onClick={()=>setAr(!ar)}><Languages size={15}/>{ar?"English":"العربية"}</button><Link href="/"><ArrowLeft size={15}/>{label("Archive","الأرشيف")}</Link></div></header>
  <section className="atlas-heading"><span className="section-label">MEMORY / SPATIAL HISTORY ENGINE</span><h1>{label("A world shaped by time","عالم صنعه الزمن")}<em>.</em></h1><p>{label("Explore civilizations, archaeological sites, empires and turning points on a navigable 3D Earth. Filter the world by historical era and open each place to discover its story.","استكشف الحضارات والمواقع الأثرية والإمبراطوريات والمنعطفات التاريخية على كرة أرضية ثلاثية الأبعاد. انتقل بين العصور وافتح كل موقع لاكتشاف حكايته.")}</p><div className="atlas-stats"><span><Globe2/> {places.length} {label("mapped places","موقعًا على الخريطة")}</span><span><Clock3/> {eras.length-1} {label("historical layers","طبقات زمنية")}</span><span><Landmark/> {label("Interactive world atlas","أطلس عالمي تفاعلي")}</span><span><BookOpen/> {historicalRecords.length} {label("deep historical records","سجلًا تاريخيًا موسعًا")}</span></div></section>
- <section className="atlas-workspace"><div className="atlas-map-panel"><div className="atlas-map-top"><span><MapPin size={15}/> {label("CLICK A COUNTRY · THEN SELECT A SITE PIN","اضغط دولة ثم اختر دبوس موقع")}</span><button onClick={()=>{setSelected("giza");setCountry("all");setCountryLabel("");}}><RotateCcw size={14}/>{label("Reset selection","إعادة التحديد")}</button></div><div className="atlas-globe" ref={host}><div className="atlas-globe-hint">{label("Drag to rotate · scroll to zoom","اسحب للتدوير · مرر للتقريب")}</div></div><div className="atlas-map-legend"><i/> {label("Historical & archaeological locations","مواقع تاريخية وأثرية")} <span>{label("Illustrative globe · not a GIS survey","كرة توضيحية وليست مسحًا جغرافيًا")}</span></div></div>
+ <section className="atlas-workspace"><div className="atlas-map-panel"><div className="atlas-map-top"><span><MapPin size={15}/> {label("SELECT A COUNTRY · ITS SITE PINS WILL APPEAR","اختر دولة وستظهر دبابيس مواقعها")}</span><button onClick={()=>{setSelected("giza");setCountry("all");setCountryLabel("");}}><RotateCcw size={14}/>{label("Reset selection","إعادة التحديد")}</button></div><div className="atlas-globe" ref={host}><div className="atlas-globe-hint">{label("Drag to rotate · scroll to zoom","اسحب للتدوير · مرر للتقريب")}</div></div><div className="atlas-map-legend"><i/> {label("Historical & archaeological locations","مواقع تاريخية وأثرية")} <span>{label("Illustrative globe · not a GIS survey","كرة توضيحية وليست مسحًا جغرافيًا")}</span></div></div>
  <aside className="atlas-detail"><div className="section-label">{label("PLACE RECORD","سجل الموقع")} / {String(places.findIndex(p=>p.id===selected)+1).padStart(2,"0")}</div><div className="atlas-detail-icon"><Landmark/></div><span className="atlas-region">{current.region} · {current.category}</span><h2>{ar?current.ar:current.name}</h2><div className="atlas-date">{current.date}</div><p>{ar?current.arDetail:current.detail}</p><div className="atlas-coords">LAT {current.lat.toFixed(3)}° · LON {current.lon.toFixed(3)}°</div>{hasFullRecord&&<Link className="atlas-record-link" href={`/atlas/${current.id}`}><BookOpen size={15}/>{label("Open complete historical record","افتح السجل التاريخي الكامل")}<ExternalLink size={13}/></Link>}<button className="atlas-source" onClick={()=>window.open("https://whc.unesco.org/en/list/","_blank","noopener,noreferrer")}>{label("Explore UNESCO World Heritage","استكشف مواقع التراث العالمي")} ↗</button></aside></section>
- <section className="atlas-index"><div className="atlas-index-heading"><div><span className="section-label">{label("THE HUMAN STORY, MAPPED","حكاية الإنسان على الخريطة")}</span><h2>{countryLabel?`${label("Exploring","تستكشف الآن")}: ${countryLabel}`:label("Click any country on the globe","اضغط على أي دولة فوق الكرة الأرضية")}</h2></div><label className="atlas-search"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={label("Search sites, monuments, cities...","ابحث عن آثار أو معالم أو مدن...")}/></label></div><div className="atlas-country-tabs"><span className="atlas-selected-country">{country==="all"?label("No country selected — click the globe","لم يتم اختيار دولة — اضغط على الكرة"):`${countryLabel||country} · ${visible.length} ${label("mapped places","موقعًا مسجلًا")}`}</span><button onClick={()=>{setCountry("all");setCountryLabel("");}}> {label("Show all places","عرض كل المواقع")} </button></div><div className="atlas-era-tabs">{eras.map(x=><button key={x.id} className={era===x.id?"active":""} onClick={()=>setEra(x.id)}>{ar?x.ar:x.en}</button>)}</div><div className="atlas-place-grid">{visible.map(p=><button key={p.id} className={selected===p.id?"active":""} onClick={()=>{setSelected(p.id);document.querySelector(".atlas-workspace")?.scrollIntoView({behavior:"smooth",block:"center"});}}><span className="atlas-place-art"><i>{p.category==="Temple"||p.category==="Necropolis"?"⌂":p.category==="Pyramid"||p.category==="Pyramid field"?"△":"✧"}</i></span><span>{p.date}</span><strong>{ar?p.ar:p.name}</strong><small>{p.region} · {p.category}</small></button>)}</div>{visible.length===0&&<p className="atlas-empty">{label("No locations match this search.","لا توجد مواقع تطابق البحث.")}</p>}</section>
+ <section className="atlas-index"><div className="atlas-index-heading"><div><span className="section-label">{label("THE HUMAN STORY, MAPPED","حكاية الإنسان على الخريطة")}</span><h2>{countryLabel?`${label("Explore its glowing pins","استكشف الدبابيس المضيئة فيها")}: ${countryLabel}`:label("Click any country on the globe","اضغط على أي دولة فوق الكرة الأرضية")}</h2></div><label className="atlas-search"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={label("Search sites, monuments, cities...","ابحث عن آثار أو معالم أو مدن...")}/></label></div><div className="atlas-country-tabs"><span className="atlas-selected-country">{country==="all"?label("No country selected — click the globe","لم يتم اختيار دولة — اضغط على الكرة"):`${countryLabel||country} · ${visible.length} ${label("mapped places","موقعًا مسجلًا")}`}</span><button onClick={()=>{setCountry("all");setCountryLabel("");}}> {label("Show all places","عرض كل المواقع")} </button></div><div className="atlas-era-tabs">{eras.map(x=><button key={x.id} className={era===x.id?"active":""} onClick={()=>setEra(x.id)}>{ar?x.ar:x.en}</button>)}</div><div className="atlas-place-grid">{visible.map(p=><button key={p.id} className={selected===p.id?"active":""} onClick={()=>{setSelected(p.id);document.querySelector(".atlas-workspace")?.scrollIntoView({behavior:"smooth",block:"center"});}}><span className="atlas-place-art"><i>{p.category==="Temple"||p.category==="Necropolis"?"⌂":p.category==="Pyramid"||p.category==="Pyramid field"?"△":"✧"}</i></span><span>{p.date}</span><strong>{ar?p.ar:p.name}</strong><small>{p.region} · {p.category}</small></button>)}</div>{visible.length===0&&<p className="atlas-empty">{label("No locations match this search.","لا توجد مواقع تطابق البحث.")}</p>}</section>
  <footer className="atlas-footer"><span>MEMORY · ATLAS OF HUMAN HISTORY</span><Link href="/timeline">{label("Open the universal timeline","افتح الخط الزمني الشامل")} ↗</Link></footer>
  </main>;
 }
