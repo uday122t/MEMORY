@@ -30,7 +30,7 @@ export default function HistoricalAtlas3D(){
  const mapVisible=visible;
  const current=places.find(p=>p.id===selected)??places[0];
  const hasFullRecord=Boolean(getHistoricalRecord(current.id));
- useEffect(()=>{let active=true;setSelectedImage("");setImageLoading(true);const title=encodeURIComponent(current.name.replace(/ /g,"_"));fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${title}`).then(r=>r.ok?r.json():Promise.reject()).then(data=>{if(active)setSelectedImage(data.thumbnail?.source||"");}).catch(()=>{if(active)setSelectedImage("");}).finally(()=>{if(active)setImageLoading(false);});return()=>{active=false;};},[current.id,current.name]);
+ useEffect(()=>{let active=true;setSelectedImage("");setImageLoading(true);const search=encodeURIComponent(`${current.name} ${current.region}`);fetch(`https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${search}&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=1000&format=json&origin=*`).then(r=>r.ok?r.json():Promise.reject()).then(data=>{const page=Object.values(data.query?.pages??{})[0] as any;if(active)setSelectedImage(page?.thumbnail?.source||"");}).catch(()=>{if(active)setSelectedImage("");}).finally(()=>{if(active)setImageLoading(false);});return()=>{active=false;};},[current.id,current.name]);
  useEffect(()=>{
   const el=host.current;
   if(!el)return;
@@ -198,7 +198,7 @@ export default function HistoricalAtlas3D(){
     -((event.clientY-rect.top)/rect.height)*2+1
    );
    raycaster.setFromCamera(pointer,camera);
-   const pinHit=raycaster.intersectObjects([...objects.current.values()],false)[0];
+   const pinHit=raycaster.intersectObjects([...objects.current.values()].filter(object=>object.visible),false)[0];
    if(pinHit?.object.userData.id){
     const placeId=String(pinHit.object.userData.id);
     setSelected(placeId);
