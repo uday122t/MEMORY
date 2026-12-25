@@ -1,3 +1,4 @@
+import { globalSites } from "./global-sites";
 export type HistoricalRecord = {
   id: string; name: string; ar: string; region: string; period: string; coordinates: string;
   overview: string; arOverview: string;
@@ -767,7 +768,19 @@ historicalRecords.push(
  {en:"Global supply chains",ar:"سلاسل الإمداد العالمية",detail:"Industrial cotton depended on global trade and colonial systems, including enslaved labour in earlier supply chains.",arDetail:"اعتمد القطن الصناعي على التجارة العالمية والأنظمة الاستعمارية، ومنها العمل المستعبد في سلاسل الإمداد السابقة."}
  ],
  sources:[{label:"Science and Industry Museum, Manchester",url:"https://www.scienceandindustrymuseum.org.uk/"},{label:"UNESCO · Derwent Valley Mills",url:"https://whc.unesco.org/en/list/1030/"},{label:"The National Archives · Industrial Revolution",url:"https://www.nationalarchives.gov.uk/education/resources/industrial-revolution/"}]
-}
+},
+...globalSites.map((site): HistoricalRecord => ({
+ id:site.id,name:site.name,ar:site.ar,region:site.region+" · "+site.country,period:site.date,coordinates:site.lat.toFixed(4)+"°, "+site.lon.toFixed(4)+"°",
+ overview:site.detail+" The archaeological record is interpreted through its architecture, material culture, inscriptions, landscape and relationship with wider regional networks. Dates and interpretations may be revised as research advances.",
+ arOverview:site.arDetail+" وتُقرأ أهمية الموقع من خلال عمارته ولقىه ونقوشه ومشهده الطبيعي وصلته بالشبكات الإقليمية. وقد تتغير التواريخ والتفسيرات مع تقدم البحث الأثري.",
+ civilizations:[{en:"Historical communities and political formations",ar:"المجتمعات والتشكيلات السياسية التاريخية",period:site.date,detail:site.culture,arDetail:"تكشف الطبقات الأثرية والنقوش والسياق الإقليمي عن المجتمعات التي عاشت في الموقع وأسهمت في تشكيله."}],
+ chronology:[{date:site.date,en:site.detail,ar:site.arDetail},{date:"Later periods",en:"The site continued to be reused, remembered, altered or studied in later historical periods; the nature of this continuity differs by location.",ar:"استُخدم الموقع أو تغير أو بقي حاضرًا في الذاكرة أو البحث خلال فترات لاحقة، وتختلف طبيعة هذا الاستمرار من مكان لآخر."}],
+ conflicts:[{name:"Regional conflicts and political transitions",ar:"الصراعات والتحولات السياسية الإقليمية",date:site.date,detail:site.conflict,arDetail:"تُفهم الصراعات ضمن سياق المنطقة ولا تُنسب أحداث عسكرية محددة للموقع دون دليل مستقل."}],
+ heritage:[{en:"Archaeological landscape",ar:"المشهد الأثري",detail:site.detail,arDetail:site.arDetail},{en:"Material culture and built heritage",ar:"التراث المادي والعمراني",detail:"Buildings, artefacts, inscriptions and landscape features preserve evidence of technology, belief, exchange and social organization.",arDetail:"تحفظ المباني واللقى والنقوش وملامح المشهد الطبيعي أدلة على التقنية والمعتقد والتبادل والتنظيم الاجتماعي."}],
+ dailyLife:[{en:"Economy, work and exchange",ar:"الاقتصاد والعمل والتبادل",detail:site.life,arDetail:"تساعد دراسة الأدوات والمساكن والمرافق واللقى على فهم العمل والإنتاج والتجارة والحياة المنزلية."},{en:"Belief and community",ar:"المعتقد والمجتمع",detail:"Ritual practice, burial, public space and domestic architecture reveal how communities organized shared life and memory.",arDetail:"تكشف الطقوس والدفن والفضاءات العامة والعمارة السكنية كيف نظمت المجتمعات حياتها وذاكرتها المشتركة."}],
+ sources:[{label:"UNESCO World Heritage Centre · "+site.name,url:site.source},{label:"UNESCO World Heritage List",url:"https://whc.unesco.org/en/list/"},{label:"UNESCO World Heritage interactive map",url:"https://whc.unesco.org/en/interactive-map/"}]
+}))
+
 );
 
 export function getHistoricalRecord(id: string) {
