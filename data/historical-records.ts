@@ -771,5 +771,5 @@ historicalRecords.push(
 );
 
 export function getHistoricalRecord(id: string) {
- return historicalRecords.find((record) => record.id === id);
+ return historicalRecords.find((record) => record.id === id) ?? (id === "constantinople1453" ? historicalRecords.find((record) => record.id === "byzantium") : undefined);
 }
