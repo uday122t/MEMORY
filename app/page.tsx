@@ -120,7 +120,7 @@ export default function Home() {
       </section>
 
       <section className="closing"><div className="closing-glow"/><Sparkles size={25}/><div className="section-label">{rtl ? "رحلتك تبدأ الآن" : "YOUR JOURNEY STARTS HERE"}</div><h2>{t.aboutTitle}</h2><p>{t.aboutText}</p><a className="primary-btn" href="#explore">{t.button}<ArrowRight size={17}/></a></section>
-      <footer><a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a><span>{t.footer}</span><span>© 2026 MEMORY</span></footer>
+      <footer><a className="brand" href="#"><span className="brand-mark">M</span><span>MEMORY<small>THE LIVING ARCHIVE</small></span></a><span>{t.footer}</span><nav className="footer-links"><a href="/about">About</a><a href="/museum">Museum</a><a href="/editorial-standards">Editorial standards</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav><span>© 2026 MEMORY</span></footer>
     </main>
   );
 }
