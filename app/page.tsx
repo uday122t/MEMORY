@@ -46,11 +46,11 @@ const topics = [
 ];
 
 const milestones = [
-  { date: "13.8 BILLION YEARS AGO", arDate: "قبل 13.8 مليار سنة", en: "The universe begins", ar: "بداية الكون", text: "The observable universe expands from an extremely hot, dense early state." },
-  { date: "4.6 BILLION YEARS AGO", arDate: "قبل 4.6 مليار سنة", en: "Earth takes shape", ar: "تشكّل الأرض", text: "Our planet forms from the disk of gas and dust around the young Sun." },
-  { date: "3.5+ BILLION YEARS AGO", arDate: "قبل أكثر من 3.5 مليار سنة", en: "Ancient life", ar: "الحياة الأولى", text: "Evidence points to early microbial life on the young Earth." },
-  { date: "300,000 YEARS AGO", arDate: "قبل 300 ألف سنة", en: "Homo sapiens", ar: "ظهور الإنسان العاقل", text: "Our species emerges in Africa, with a long story of migration and change." },
-  { date: "5,000+ YEARS AGO", arDate: "قبل أكثر من 5 آلاف سنة", en: "Cities and writing", ar: "المدن والكتابة", text: "Complex societies and writing systems reshape human life." }
+  { date: "13.8 BILLION YEARS AGO", arDate: "قبل 13.8 مليار سنة", en: "The universe begins", ar: "بداية الكون", text: "The observable universe expands from an extremely hot, dense early state.", arText: "بدأ الكون المرصود بالتمدد من حالة مبكرة شديدة الحرارة والكثافة." },
+  { date: "4.6 BILLION YEARS AGO", arDate: "قبل 4.6 مليار سنة", en: "Earth takes shape", ar: "تشكّل الأرض", text: "Our planet forms from the disk of gas and dust around the young Sun.", arText: "تكوّن كوكبنا من قرص الغاز والغبار المحيط بالشمس الفتية." },
+  { date: "3.5+ BILLION YEARS AGO", arDate: "قبل أكثر من 3.5 مليار سنة", en: "Ancient life", ar: "الحياة الأولى", text: "Evidence points to early microbial life on the young Earth.", arText: "تشير الأدلة إلى وجود حياة ميكروبية مبكرة على الأرض الفتية." },
+  { date: "300,000 YEARS AGO", arDate: "قبل 300 ألف سنة", en: "Homo sapiens", ar: "ظهور الإنسان العاقل", text: "Our species emerges in Africa, with a long story of migration and change.", arText: "ظهر نوعنا في أفريقيا، وبدأت رحلة طويلة من الهجرة والتغير." },
+  { date: "5,000+ YEARS AGO", arDate: "قبل أكثر من 5 آلاف سنة", en: "Cities and writing", ar: "المدن والكتابة", text: "Complex societies and writing systems reshape human life.", arText: "أعادت المجتمعات المعقدة وأنظمة الكتابة تشكيل حياة البشر." }
 ];
 
 const articles = [
@@ -97,20 +97,20 @@ export default function Home() {
       <section className="explore-section" id="explore">
         <div className="section-label">01 / {rtl ? "خريطة المعرفة" : "THE KNOWLEDGE MAP"}</div>
         <div className="section-heading"><div><h2>{t.explore}</h2><p>{t.exploreSub}</p></div><span className="heading-index">01 — 06</span></div>
-        <div className="topic-grid">{topics.map(topic => { const Icon = topic.icon; return <a href="#library" className={"topic-card " + topic.art} key={topic.id}><div className="topic-top"><span>{topic.no} / {topic.count}</span><Icon size={23}/></div><div className="topic-art"><div className="art-core"/><div className="art-ring"/></div><div className="topic-copy"><h3>{rtl ? topic.ar : topic.en}</h3><p>{rtl ? topic.arDesc : topic.desc}</p><span>{t.read}<ArrowUpRight size={15}/></span></div></a>; })}</div>
+        <div className="topic-grid">{topics.map(topic => { const Icon = topic.icon; return <a href={"/topics/" + topic.id} className={"topic-card " + topic.art} key={topic.id}><div className="topic-top"><span>{topic.no} / {topic.count}</span><Icon size={23}/></div><div className="topic-art"><div className="art-core"/><div className="art-ring"/></div><div className="topic-copy"><h3>{rtl ? topic.ar : topic.en}</h3><p>{rtl ? topic.arDesc : topic.desc}</p><span>{t.read}<ArrowUpRight size={15}/></span></div></a>; })}</div>
       </section>
 
       <section className="timeline-section" id="timeline">
         <div className="section-label">02 / {rtl ? "رحلة عبر الزمن" : "A JOURNEY THROUGH TIME"}</div>
         <div className="section-heading"><div><h2>{t.timeline}</h2><p>{t.timelineSub}</p></div><Clock3 size={28}/></div>
-        <div className="timeline">{milestones.map((m, i) => <article className="milestone" key={m.date}><div className="milestone-date">{rtl ? m.arDate : m.date}</div><div className="milestone-dot">{String(i + 1).padStart(2, "0")}</div><div className="milestone-copy"><h3>{rtl ? m.ar : m.en}</h3><p>{m.text}</p></div></article>)}</div>
+        <div className="timeline">{milestones.map((m, i) => <article className="milestone" key={m.date}><div className="milestone-date">{rtl ? m.arDate : m.date}</div><div className="milestone-dot">{String(i + 1).padStart(2, "0")}</div><div className="milestone-copy"><h3>{rtl ? m.ar : m.en}</h3><p>{rtl ? m.arText : m.text}</p></div></a>)}</div>
       </section>
 
       <section className="library-section" id="library">
         <div className="section-label">03 / {rtl ? "مكتبة المعرفة" : "THE KNOWLEDGE LIBRARY"}</div>
         <div className="section-heading"><div><h2>{t.library}</h2><p>{t.librarySub}</p></div><BookOpen size={28}/></div>
         <div className="library-tools"><label className="search-box"><Search size={18}/><input value={query} onChange={e => setQuery(e.target.value)} placeholder={t.search}/></label><div className="filter-row"><button className={filter === "all" ? "active" : ""} onClick={() => setFilter("all")}>{t.all}</button>{topics.map(topic => <button key={topic.id} className={filter === topic.id ? "active" : ""} onClick={() => setFilter(topic.id)}>{rtl ? topic.ar : topic.en}</button>)}</div></div>
-        <div className="article-grid">{filtered.map((a, i) => <article className="article-card" key={a.en}><div className="article-meta"><span>{a.tag}</span><span>{String(i + 1).padStart(2, "0")}</span></div><h3>{rtl ? a.ar : a.en}</h3><div className="article-foot"><span>{a.time}</span><ArrowUpRight size={17}/></div></article>)}</div>
+        <div className="article-grid">{filtered.map((a, i) => <a href={"/topics/" + a.category} className="article-card" key={a.en}><div className="article-meta"><span>{a.tag}</span><span>{String(i + 1).padStart(2, "0")}</span></div><h3>{rtl ? a.ar : a.en}</h3><div className="article-foot"><span>{a.time}</span><ArrowUpRight size={17}/></div></article>)}</div>
         {filtered.length === 0 && <p className="empty-state">{rtl ? "لا توجد نتائج مطابقة." : "No matching topics found."}</p>}
       </section>
 
