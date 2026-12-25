@@ -70,10 +70,13 @@ export default function HistoricalAtlas3D(){
 
   const getCountryCode=(feature:any)=>{
    const p=feature.properties??{};
-   const raw=p.ISO_A2_EH??p.ISO_A2??p.WB_A2??p["ISO3166-1-Alpha-2"];
-   if(!raw||raw==="-99")return undefined;
+   const candidates=[p.ISO_A2_EH,p.ISO_A2,p.WB_A2,p["ISO3166-1-Alpha-2"]];
+   const raw=candidates.find(value=>value&&String(value).toUpperCase()!=="-99");
+   if(!raw)return undefined;
    const code=String(raw).toUpperCase();
-   return code==="IL"?"PS":code;
+   // Keep Israel separate from Palestine; never relabel one country's polygon as the other.
+   if(code==="IL")return undefined;
+   return code;
   };
   const polygonsOf=(feature:any)=>{
    const geometry=feature.geometry;
@@ -154,24 +157,24 @@ export default function HistoricalAtlas3D(){
   objects.current.clear();
   places.forEach(place=>{
    const pin=new THREE.Mesh(
-    new THREE.SphereGeometry(.12,18,18),
+    new THREE.SphereGeometry(.17,20,20),
     new THREE.MeshBasicMaterial({color:place.id===selected?"#fff0a6":"#73e7ff",emissive:"#167ca0",emissiveIntensity:1.15})
    );
-   pin.position.copy(xyz(place.lat,place.lon,5.12));
+   pin.position.copy(xyz(place.lat,place.lon,5.18));
    pin.userData.id=place.id;
    pinGroup.add(pin);
    objects.current.set(place.id,pin);
    const halo=new THREE.Mesh(
-    new THREE.SphereGeometry(.22,16,16),
+    new THREE.SphereGeometry(.34,18,18),
     new THREE.MeshBasicMaterial({color:"#55dfff",transparent:true,opacity:.24,depthWrite:false})
    );
    halo.position.copy(pin.position);
    pinGroup.add(halo);
    const stem=new THREE.Mesh(
-    new THREE.CylinderGeometry(.018,.018,.25,7),
+    new THREE.CylinderGeometry(.025,.025,.34,8),
     new THREE.MeshBasicMaterial({color:"#70dfff",transparent:true,opacity:.9})
    );
-   stem.position.copy(xyz(place.lat,place.lon,5.015));
+   stem.position.copy(xyz(place.lat,place.lon,5.035));
    stem.lookAt(0,0,0);
    pinGroup.add(stem);
   });
