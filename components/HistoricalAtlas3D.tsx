@@ -55,7 +55,7 @@ const places:Place[] = [
 ];
 const countryByPlace:Record<string,string> = {giza:"EG",thebes:"EG","abu-simbel":"EG",karnak:"EG","luxor-temple":"EG","valley-kings":"EG",saqqara:"EG",dahshur:"EG",meidum:"EG",philae:"EG",edfu:"EG","kom-ombo":"EG",abydos:"EG","tell-el-amarna":"EG",tanis:"EG",alexandria:"EG","coptic-cairo":"EG","citadel-cairo":"EG",jericho:"PS",petra:"JO",babylon:"IQ",ur:"IQ",persepolis:"IR",athens:"GR",rome:"IT",palmyra:"SY",aksum:"ET",byzantium:"TR",constantinople1453:"TR",baghdad:"IQ",cordoba:"ES",timbuktu:"ML",angkor:"KH",machu:"PE",tenochtitlan:"MX",versailles:"FR",industrial:"GB",indus:"PK",teotihuacan:"MX",greatZimbabwe:"ZW",kyoto:"JP",stonehenge:"GB"};
 const countries=[{id:"all",ar:"كل الدول",en:"All countries"},{id:"EG",ar:"مصر",en:"Egypt"},{id:"PS",ar:"فلسطين",en:"Palestine"},{id:"JO",ar:"الأردن",en:"Jordan"},{id:"IQ",ar:"العراق",en:"Iraq"},{id:"IR",ar:"إيران",en:"Iran"},{id:"GR",ar:"اليونان",en:"Greece"},{id:"IT",ar:"إيطاليا",en:"Italy"},{id:"TR",ar:"تركيا",en:"Türkiye"},{id:"SY",ar:"سوريا",en:"Syria"},{id:"ET",ar:"إثيوبيا",en:"Ethiopia"},{id:"ES",ar:"إسبانيا",en:"Spain"},{id:"ML",ar:"مالي",en:"Mali"},{id:"KH",ar:"كمبوديا",en:"Cambodia"},{id:"PE",ar:"بيرو",en:"Peru"},{id:"MX",ar:"المكسيك",en:"Mexico"},{id:"FR",ar:"فرنسا",en:"France"},{id:"GB",ar:"بريطانيا",en:"United Kingdom"},{id:"PK",ar:"باكستان",en:"Pakistan"},{id:"ZW",ar:"زيمبابوي",en:"Zimbabwe"},{id:"JP",ar:"اليابان",en:"Japan"}];
-const eras =
+const eras = [
 {id:"all",en:"All eras",ar:"كل العصور"},
 {id:"prehistoric",en:"Prehistory",ar:"ما قبل التاريخ"},
 {id:"ancient",en:"Ancient world",ar:"العالم القديم"},
